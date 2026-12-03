@@ -1,0 +1,188 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Club calendars//DE
+X-WR-CALNAME:Berghain
+COLOR:#858585
+X-APPLE-CALENDAR-COLOR:#858585
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:Hyper Real
+DTSTART:20261203T210000Z
+DTSTAMP:20261203T210000Z
+UID:b5e25177bb416d6bc4ce585eb1bf082abe9d5d26b720e6eb6f778bf3de9cad20@club-
+ calendar
+DESCRIPTION:Thursday 03.12.2026 start 22:00 Hyper Real Säule Iarna Live 
+ \, Denham Audio \, Kutmah \, MA SHA \, Opium Hum
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80855/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Your Love
+DTSTART:20261204T210000Z
+DTSTAMP:20261204T210000Z
+UID:93b677408b8d6e9b99a51707368c9f091b97928457248bc2094a656ac2523783@club-
+ calendar
+DESCRIPTION:Friday 04.12.2026 start 22:00 Your Love Panorama Bar Kalypso B
+ ang Live \, Lakuti b2b Tama Sumo \, NM DJ \, Yvonne Turner
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80804/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Klubnacht
+DTSTART:20261205T225900Z
+DTSTAMP:20261205T225900Z
+UID:06412fe8bc4b8f509597cbcb94ab8f2ee090ffc70b05f743dcc5739ddeff826f@club-
+ calendar
+DESCRIPTION:Saturday 05.12.2026 start 23:59 Klubnacht Berghain DJ Maria. 
+ \, DJ Rush \, Fadi Mohem \, Kr!z \, Kyle Geiger \, Ogazón \, Red Rooms Pa
+ norama Bar BASHKKA \, Derrick Carter \, Ferg b2b Brennan \, Fiedel \, Luke
+  Solomon \, Rosie Ama \, Tal Fussman
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80754/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:weeeirdos
+DTSTART:20261210T210000Z
+DTSTAMP:20261210T210000Z
+UID:67a2dbaaec8945a74f7dd08f31385405c11c0a8dd53f275a02cb2094d5d31639@club-
+ calendar
+DESCRIPTION:Thursday 10.12.2026 start 22:00 weeeirdos Säule DJ Skin \, Fu
+ mi \, James Newmarch B2B Voicedrone \, Lolsnake
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80856/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Time Passages
+DTSTART:20261211T210000Z
+DTSTAMP:20261211T210000Z
+UID:794534f68301a2b59bba79c0f201a68c8b43cbe9cfeac32072043a7480a4e775@club-
+ calendar
+DESCRIPTION:Friday 11.12.2026 start 22:00 Time Passages Panorama Bar Binh 
+ \, Craig Richards \, Leo Leal \, Sandrien \, Skatman
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80805/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Geburtstags Klubnacht
+DTSTART:20261212T210000Z
+DTSTAMP:20261212T210000Z
+UID:64be4fa7c0eb0c0c08824575911247243a2292bde60ce15d6f95f398b0fdccae@club-
+ calendar
+DESCRIPTION:Saturday 12.12.2026 start 22:00 Geburtstags Klubnacht Berghain
+  Blawan Live \, Akua \, Andy Martin \, Cecilia Tosh \, Christian AB \, Dec
+ oder \, Emily Jeanne \, Joel Mull \, Stranger \, Zvrra Panorama Bar Barbar
+ a Preisinger \, Cosmo \, Head High \, Jane Fitz \, Karine \, LADYMONIX \, 
+ Makam \, MATISA \, Shakolin \, Victor \, Yamarchy Elektroakustischer Salon
+  Joy Guidry Live \, KMRU Live \, Annna \, GAVSBORG \, Marylou \, Richard A
+ kingbehin
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80755/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aufnahme + Wiedergabe
+DTSTART:20261217T210000Z
+DTSTAMP:20261217T210000Z
+UID:43ad293c5293a8b5473630cdebc59b4d3d045595af5c8067d1140df48f92ee6b@club-
+ calendar
+DESCRIPTION:Thursday 17.12.2026 start 22:00 Aufnahme + Wiedergabe Säule F
+ lirren Live \, Friedemann Kootz \, Henryk Gericke \, Mijk van Dijk \, Phil
+ ipp Strobel
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80857/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE FROM EARTH
+DTSTART:20261218T210000Z
+DTSTAMP:20261218T210000Z
+UID:400418a28625c21f741c5ef7b5c3bb6753285e9dbc64a5d4ad2b23fbadd7195b@club-
+ calendar
+DESCRIPTION:Friday 18.12.2026 start 22:00 LIVE FROM EARTH Panorama Bar DJ 
+ AYA \, DJ Gigola \, George Daniel \, Kamma \, Nikki Nair \, Pablo Bozzi \,
+  Povoa \, Southstar Berghain Silicia Live \, Adrián Mills \, Boys Noize 
+ \, Brutalismus 3000 \, Kavari \, MCR-T \, TSVI
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80806/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Klubnacht
+DTSTART:20261219T225900Z
+DTSTAMP:20261219T225900Z
+UID:802d7d95906b042cbdbc62139bcb9da6633ab8f879552a5943520a4978b6ac38@club-
+ calendar
+DESCRIPTION:Saturday 19.12.2026 start 23:59 Klubnacht Berghain Ben Klock 
+ \, DJ Red \, Dustin Zahn \, Inox Traxx \, Jesse G \, Nastia Reigel \, Ster
+ ac Panorama Bar Antal \, Aurora Halal \, Avalon Emerson \, DJ Dustin \, HU
+ NEE \, Paquita Gordon \, Polygonia \, Roi Perez
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80756/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Finest XMAS
+DTSTART:20261225T210000Z
+DTSTAMP:20261225T210000Z
+UID:de9cc187355ec4bbf6e534b67fc78c3d4288f977084b9e27307183e8f014237d@club-
+ calendar
+DESCRIPTION:Friday 25.12.2026 start 22:00 Finest XMAS Panorama Bar Margare
+ t Dygas \, nd_baumecker \, Shonky
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80807/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holy Klubnacht
+DTSTART:20261226T225900Z
+DTSTAMP:20261226T225900Z
+UID:ca41d54e7df2ee1d72368991149e1290b563f329a4233120465c1ce011bcdf2e@club-
+ calendar
+DESCRIPTION:Saturday 26.12.2026 start 23:59 Holy Klubnacht Berghain Dasha 
+ Rush \, Decka \, DHÆÜR \, Isabel Soto \, LYRIC \, Marcal \, Oscar Mulero
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80757/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Silvester Klubnacht
+DTSTART:20270101T000000Z
+DTSTAMP:20270101T000000Z
+UID:a1a3f5903e861e64ce9508314c9225d64f387493777e4f9551e56b393f4d49cc@club-
+ calendar
+DESCRIPTION:Friday 01.01.2027 start 01:00 Silvester Klubnacht Berghain ABS
+ 8LUTE \, Amanda Mussi \, BLANKA \, Chami \, Fiedel \, Kangding Ray \, Luke
+  Slater \, Marie-Julie \, Norman Nodge \, Ogazón \, Olivia Mendez \, Rosa
+ ti \, Roulita \, Rødhåd Panorama Bar André Galluzzi \, BASHKKA \, CRYME
+  \, Edward \, Gabrielle Kwarteng \, Marie Montexier \, Mike Starr \, nd_ba
+ umecker \, Oracy \, Pancratio \, Radio Slave \, Sedef Adasï \, Virginia 
+ \, Yamour XXX-Floor Bell Towers \, Boys' Shorts \, Broccoli \, Budino \, C
+ ormac \, Curses \, I-F \, Kidcat \, Kittin & The Hacker \, PARAMIDA \, Pro
+ m Night \, Soundstream Elektroakustischer Salon Efdemin Live \, JakoJako L
+ ive \, Tobias. Live \, after/Schneider \, BANU \, Christian AB \, Dorisbur
+ g \, Jeena \, MXD \, Nick Höppner
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/80808/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Erste Klubnacht
+DTSTART:20270102T225900Z
+DTSTAMP:20270102T225900Z
+UID:6233533f492d03e6d33db7552fe5166c07a09ac804efea023040eb48b93c4d91@club-
+ calendar
+DESCRIPTION:Saturday 02.01.2027 start 23:59 Erste Klubnacht Berghain Altin
+ bas \, Amotik \, GiGi FM \, Phase Fatale \, Pink Concrete \, Rene Wise \, 
+ Steffi Panorama Bar Blasha & Allatt \, Cinthie \, Fadi Mohem \, Gerd Janso
+ n \, Ian Pooley \, Meat \, Ryan Elliott XXX-Floor Boris \, Sound Metaphors
+  DJs
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/83068/
+END:VEVENT
+END:VCALENDAR
