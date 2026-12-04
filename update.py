@@ -1,4 +1,6 @@
 import re, hashlib, requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -10,7 +12,9 @@ zone=ZoneInfo("Europe/Berlin")
 date=re.compile(r"\b\d{2}\.\d{2}\.\d{4}\b")
 clock=re.compile(r"\b\d{1,2}:\d{2}\b")
 def generate(name,color,filename,url,lab=False):
-    response=requests.get(url,timeout=45)
+    with requests.Session() as session:
+        session.mount('https://', HTTPAdapter(max_retries=Retry(total=3, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504])))
+        response=session.get(url,timeout=45)
     response.raise_for_status()
     page=BeautifulSoup(response.text,"html.parser")
     cal=Calendar()
@@ -50,5 +54,20 @@ def generate(name,color,filename,url,lab=False):
     if not seen: raise RuntimeError("No events parsed: "+name)
     print(name,len(seen))
     return filename,cal.to_ical()
-results=[generate("Berghain","#858585","berghain.ics","https://www.berghain.berlin/en/program/"),generate("Lab.oratory","#FFFFF0","laboratory.ics","https://www.lab-oratory.de/",True)]
-for filename,data in results: Path(filename).write_bytes(data)
+configs = [
+    ("Berghain","#858585","berghain.ics","https://www.berghain.berlin/en/program/",False),
+    ("Lab.oratory","#FFFFF0","laboratory.ics","https://www.lab-oratory.de/",True),
+]
+successes = 0
+for config in configs:
+    try:
+        filename, data = generate(*config)
+        target = Path(filename)
+        temp = target.with_suffix(".ics.tmp")
+        temp.write_bytes(data)
+        temp.replace(target)
+        successes += 1
+    except (requests.RequestException, RuntimeError, OSError) as exc:
+        print(f"::warning::{config[0]}: {exc}; existing calendar retained")
+if not successes:
+    raise SystemExit("Neither calendar could be updated")
