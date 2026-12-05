@@ -6,18 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Your Love
-DTSTART:20261204T210000Z
-DTSTAMP:20261204T210000Z
-UID:93b677408b8d6e9b99a51707368c9f091b97928457248bc2094a656ac2523783@club-
- calendar
-DESCRIPTION:Friday 04.12.2026 start 22:00 Your Love Panorama Bar Kalypso B
- ang Live \, Lakuti b2b Tama Sumo \, NM DJ \, Yvonne Turner
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80804/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Klubnacht
 DTSTART:20261205T225900Z
 DTSTAMP:20261205T225900Z
@@ -64,10 +52,10 @@ UID:64be4fa7c0eb0c0c08824575911247243a2292bde60ce15d6f95f398b0fdccae@club-
 DESCRIPTION:Saturday 12.12.2026 start 22:00 Geburtstags Klubnacht Berghain
   Blawan Live \, Akua \, Andy Martin \, Cecilia Tosh \, Christian AB \, Dec
  oder \, Emily Jeanne \, Joel Mull \, Stranger \, Zvrra Panorama Bar Barbar
- a Preisinger \, Cosmo \, Head High \, Jane Fitz \, Karine \, LADYMONIX \, 
- Makam \, MATISA \, Shakolin \, Victor \, Yamarchy Elektroakustischer Salon
-  Joy Guidry Live \, KMRU Live \, Annna \, GAVSBORG \, Marylou \, Richard A
- kingbehin
+ a Preisinger \, Cosmo \, Head High \, Jane Fitz \, Karine B2B Shakolin \, 
+ LADYMONIX \, Makam \, MATISA \, Victor \, Yamarchy Elektroakustischer Salo
+ n Joy Guidry Live \, KMRU Live \, Annna \, Marylou \, Richard Akingbehin &
+  GAVSBORG
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/80755/
