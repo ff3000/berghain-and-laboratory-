@@ -6,20 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Klubnacht
-DTSTART:20261205T225900Z
-DTSTAMP:20261205T225900Z
-UID:06412fe8bc4b8f509597cbcb94ab8f2ee090ffc70b05f743dcc5739ddeff826f@club-
- calendar
-DESCRIPTION:Saturday 05.12.2026 start 23:59 Klubnacht Berghain DJ Maria. 
- \, DJ Rush \, Fadi Mohem \, Kr!z \, Kyle Geiger \, Ogazón \, Red Rooms Pa
- norama Bar BASHKKA \, Derrick Carter \, Ferg b2b Brennan \, Fiedel \, Luke
-  Solomon \, Rosie Ama \, Tal Fussman
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80754/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:weeeirdos
 DTSTART:20261210T210000Z
 DTSTAMP:20261210T210000Z
