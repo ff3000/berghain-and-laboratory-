@@ -6,18 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:weeeirdos
-DTSTART:20261210T210000Z
-DTSTAMP:20261210T210000Z
-UID:67a2dbaaec8945a74f7dd08f31385405c11c0a8dd53f275a02cb2094d5d31639@club-
- calendar
-DESCRIPTION:Thursday 10.12.2026 start 22:00 weeeirdos Säule DJ Skin \, Fu
- mi \, James Newmarch B2B Voicedrone \, Lolsnake
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80856/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Time Passages
 DTSTART:20261211T210000Z
 DTSTAMP:20261211T210000Z
@@ -65,10 +53,10 @@ DTSTART:20261218T210000Z
 DTSTAMP:20261218T210000Z
 UID:400418a28625c21f741c5ef7b5c3bb6753285e9dbc64a5d4ad2b23fbadd7195b@club-
  calendar
-DESCRIPTION:Friday 18.12.2026 start 22:00 LIVE FROM EARTH Panorama Bar DJ 
- AYA \, DJ Gigola \, George Daniel \, Kamma \, Nikki Nair \, Pablo Bozzi \,
-  Povoa \, Southstar Berghain Silicia Live \, Adrián Mills \, Boys Noize 
- \, Brutalismus 3000 \, Kavari \, MCR-T \, TSVI
+DESCRIPTION:Friday 18.12.2026 start 22:00 LIVE FROM EARTH Berghain Silicia
+  Live \, Brutalismus 3000 B2B Boys Noize \, Kavari \, MCR-T B2B Adrián Mi
+ lls \, TSVI Panorama Bar DJ AYA \, DJ Gigola B2B George Daniel \, Kamma \,
+  Pablo Bozzi \, Povoa B2B Nikki Nair \, Southstar
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/80806/
@@ -81,8 +69,8 @@ UID:802d7d95906b042cbdbc62139bcb9da6633ab8f879552a5943520a4978b6ac38@club-
  calendar
 DESCRIPTION:Saturday 19.12.2026 start 23:59 Klubnacht Berghain Ben Klock 
  \, DJ Red \, Dustin Zahn \, Inox Traxx \, Jesse G \, Nastia Reigel \, Ster
- ac Panorama Bar Antal \, Aurora Halal \, Avalon Emerson \, DJ Dustin \, HU
- NEE \, Paquita Gordon \, Polygonia \, Roi Perez
+ ac Panorama Bar Antal B2B HUNEE \, Aurora Halal \, Avalon Emerson \, DJ Du
+ stin \, Paquita Gordon \, Polygonia \, Roi Perez
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/80756/
