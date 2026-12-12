@@ -115,4 +115,14 @@ LOCATION:Lab.oratory\, Berlin
 TRANSP:TRANSPARENT
 URL:https://in-gear.de/locations/berlin-lab-oratory/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SPORTSWEAR
+DTSTART:20270110T150000Z
+DTSTAMP:20270110T150000Z
+UID:1261fa85a681b2ed3c8f5cadf4eba5431bd95e65593130b475cf47c53d3958f7@club-
+ calendar
+LOCATION:Lab.oratory\, Berlin
+TRANSP:TRANSPARENT
+URL:https://in-gear.de/locations/berlin-lab-oratory/
+END:VEVENT
 END:VCALENDAR
