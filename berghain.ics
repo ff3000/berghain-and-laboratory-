@@ -6,20 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:LIVE FROM EARTH
-DTSTART:20261218T210000Z
-DTSTAMP:20261218T210000Z
-UID:400418a28625c21f741c5ef7b5c3bb6753285e9dbc64a5d4ad2b23fbadd7195b@club-
- calendar
-DESCRIPTION:Friday 18.12.2026 start 22:00 LIVE FROM EARTH Berghain Silicia
-  Live \, Brutalismus 3000 B2B Boys Noize \, Kavari \, MCR-T B2B Adrián Mi
- lls \, TSVI Panorama Bar Courtesy \, DJ AYA \, DJ Gigola B2B George Daniel
-  \, Pablo Bozzi \, Povoa B2B Nikki Nair \, Southstar
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80806/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Klubnacht
 DTSTART:20261219T225900Z
 DTSTAMP:20261219T225900Z
