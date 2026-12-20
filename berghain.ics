@@ -6,20 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Klubnacht
-DTSTART:20261219T225900Z
-DTSTAMP:20261219T225900Z
-UID:802d7d95906b042cbdbc62139bcb9da6633ab8f879552a5943520a4978b6ac38@club-
- calendar
-DESCRIPTION:Saturday 19.12.2026 start 23:59 Klubnacht Berghain Ben Klock 
- \, DJ Red \, Dustin Zahn \, Inox Traxx \, Jesse G \, Nastia Reigel \, Ster
- ac Panorama Bar Antal B2B HUNEE \, Aurora Halal \, Avalon Emerson \, DJ Du
- stin \, Paquita Gordon \, Polygonia \, Roi Perez
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80756/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Finest XMAS
 DTSTART:20261225T210000Z
 DTSTAMP:20261225T210000Z
