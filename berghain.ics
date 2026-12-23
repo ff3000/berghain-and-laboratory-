@@ -41,11 +41,11 @@ DESCRIPTION:Friday 01.01.2027 start 01:00 Silvester Klubnacht Berghain ABS
  ti \, Roulita \, Rødhåd Panorama Bar André Galluzzi \, BASHKKA \, CRYME
   \, Edward \, Gabrielle Kwarteng \, Marie Montexier \, Mike Starr \, nd_ba
  umecker \, Oracy \, Pancratio \, Radio Slave \, Sedef Adasï \, Virginia 
- \, Yamour XXX-Floor Bell Towers \, Boys' Shorts \, Broccoli \, Budino \, C
- ormac \, Curses \, I-F \, Kidcat \, Kittin & The Hacker \, PARAMIDA \, Pro
- m Night \, Soundstream Elektroakustischer Salon Efdemin Live \, JakoJako L
- ive \, Tobias. Live \, after/Schneider \, BANU \, Christian AB \, Dorisbur
- g \, Jeena \, MXD \, Nick Höppner \, Thaïs
+ \, Yamour XXX-Floor Bell Towers \, Boys' Shorts \, Budino \, Cormac \, Cur
+ ses \, I-F \, Kidcat B2B Broccoli \, Kittin & The Hacker \, PARAMIDA \, Pr
+ om Night \, Soundstream Elektroakustischer Salon Efdemin Live \, JakoJako 
+ Live \, Tobias. Live \, after/Schneider \, BANU \, Christian AB \, Dorisbu
+ rg \, Jeena \, MXD \, Nick Höppner \, Thaïs
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/80808/
@@ -58,9 +58,9 @@ UID:6233533f492d03e6d33db7552fe5166c07a09ac804efea023040eb48b93c4d91@club-
  calendar
 DESCRIPTION:Saturday 02.01.2027 start 23:59 Erste Klubnacht Berghain Altin
  bas \, Amotik \, GiGi FM \, Phase Fatale \, Pink Concrete \, Rene Wise \, 
- Steffi Panorama Bar Blasha & Allatt \, Cinthie \, Fadi Mohem \, Gerd Janso
- n \, Ian Pooley \, Meat \, Ryan Elliott XXX-Floor Boris \, Sound Metaphors
-  DJs
+ Steffi Panorama Bar Blasha & Allatt \, Cinthie B2B Meat \, Fadi Mohem \, G
+ erd Janson \, Ian Pooley \, Ryan Elliott XXX-Floor Boris \, Sound Metaphor
+ s DJs
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/83068/
@@ -139,7 +139,7 @@ DESCRIPTION:Friday 22.01.2027 doors 21:00\n        \n        start 21:30 C
  \, Sam Slater Live \, Debit B2B Kontranatura \, Evil Grimace Säule Javier
   Areal Vélez Live \, Lord Spikeheart Live \, Lucy Railton Live \, Mark Fe
  ll Live \, Kavari \, Masaru Hatanaka Panorama Bar Blck Mamba \, DJ P2N \, 
- Hero Created \, NegoO \, Pierre Kwenders \, San Farafina
+ Hero Created \, NegoO \, Pierre Kwenders \, San Farafina \, Vidou H
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/82214/
@@ -229,5 +229,17 @@ DESCRIPTION:Saturday 30.01.2027 start 23:59 Klubnacht Berghain Alex Levin
 LOCATION:Berghain\, Berlin
 TRANSP:TRANSPARENT
 URL:https://www.berghain.berlin/en/event/83137/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alewya
+DTSTART:20270310T190000Z
+DTSTAMP:20270310T190000Z
+UID:ee6c26d687786311a3d740ab752937d156730d515d589d29d1725d7b17f4b2a3@club-
+ calendar
+DESCRIPTION:Wednesday 10.03.2027 doors 19:00\n        \n        start 20:0
+ 0 Alewya Berghain Alewya Live
+LOCATION:Berghain\, Berlin
+TRANSP:TRANSPARENT
+URL:https://www.berghain.berlin/en/event/83285/
 END:VEVENT
 END:VCALENDAR
