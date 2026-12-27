@@ -376,6 +376,19 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:108c3f24-b351-51c8-b561-5a5942d36602@faglife.invalid
+DTSTART:20261227T180000Z
+SUMMARY:Bizarre as we are · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | All Gender\nhttps://www.siegessaeule.de/te
+ rmine/sex/
+URL:https://www.siegessaeule.de/termine/sex/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:a875a799-fb63-551f-94cd-716363b3bf1f@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20261227T183000Z
@@ -391,17 +404,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8d4eaf1-76b6-503e-aea7-5e1df68b07a2@faglife.invalid
-DTSTAMP:20261226T054806Z
-DTSTART:20261227T210000Z
+DTSTAMP:20261227T170219Z
+DTSTART:20261227T190000Z
 SUMMARY:Sunny Night · Hafen
-LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+LOCATION:Hafen\, Motzstraße 19\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/hafen-sunny-night
- -26/2026-12-27/22%3A00/
-URL:https://www.siegessaeule.de/termine/bars/hafen-sunny-night-26/2026-12-2
- 7/22%3A00/
+DESCRIPTION:Bar | Disco\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:a454e014-675f-58ae-a877-ba4bd3959c1c@faglife.invalid
@@ -446,6 +458,20 @@ URL:https://www.siegessaeule.de/termine/bars/boyberry-special/2026-12-28/18
  %3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7733be0e-45b4-5328-86f5-77d06e9332cd@faglife.invalid
+DTSTART:20261228T170000Z
+SUMMARY:Blue Monday Chillout · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode\nhttps://www.siegessaeule.d
+ e/termine/sex/
+URL:https://www.siegessaeule.de/termine/sex/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e68d719b-8bf2-55a9-ae2e-a83e633f8a4c@faglife.invalid
@@ -505,17 +531,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a61b575f-3356-5e75-94dc-625181378245@faglife.invalid
-DTSTAMP:20261226T054806Z
-DTSTART:20261228T200000Z
+DTSTAMP:20261227T170219Z
+DTSTART:20261228T210000Z
 SUMMARY:Ein Schiff wird kommen · Hafen
-LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+LOCATION:Hafen\, Motzstraße 19\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar | DJ · derMicha\nhttps://www.siegessaeule.de/termine/bars/
- hafen-ein-schiff-wird-kommen-25/2026-12-28/21%3A00/
-URL:https://www.siegessaeule.de/termine/bars/hafen-ein-schiff-wird-kommen-2
- 5/2026-12-28/21%3A00/
+DESCRIPTION:Bar | DJ derMicha · Schlager\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ad15cd51-06cb-5cf3-9d0f-348c1c175a4d@faglife.invalid
@@ -558,6 +583,19 @@ URL:https://www.siegessaeule.de/termine/bars/boyberry-youngsters-special-26
  /2026-12-29/18%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d1d9e34-c41b-509a-b0e6-e070c3f30b67@faglife.invalid
+DTSTART:20261229T170000Z
+SUMMARY:Fake NYE 26 · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Bleach\, Mari Corolla\, Free Unwanted Music\, Idzi Ssck\,
+  Souci\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:23d9727f-f62b-5407-a5ed-91e7094b731e@faglife.invalid
@@ -694,6 +732,18 @@ DESCRIPTION:Bar\nhttps://www.gay-party.de/berlin/upcoming
 URL:https://www.gay-party.de/berlin/upcoming
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e39d3424-8d15-5697-8a99-8254996de070@faglife.invalid
+DTSTART:20261230T160000Z
+SUMMARY:Tipsy Lesbian Wednesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/
+URL:https://www.siegessaeule.de/termine/bars/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b66fb354-eca6-5592-a263-342290ec7a0f@faglife.invalid
@@ -950,17 +1000,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f01f5e2-0308-5fc1-a976-2a6730fd7865@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20261231T200000Z
 SUMMARY:Tipsy’s NYE Extravaganza · Tipsy Bear
-LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar | DJ · Snax b2b Orik\nhttps://www.siegessaeule.de/termine/
- bars/tipsys-nye-extravaganza/2026-12-31/21%3A00/
-URL:https://www.siegessaeule.de/termine/bars/tipsys-nye-extravaganza/2026-1
- 2-31/21%3A00/
+DESCRIPTION:Bar | Einlass 20 Uhr · DJ Snax b2b Orik\nhttps://www.tipsybear
+ berlin.com/events
+URL:https://www.tipsybearberlin.com/events
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+DTEND:20270101T040000Z
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:ddb85fca-b8d6-5747-8a45-ab761459fe2f@faglife.invalid
@@ -1147,15 +1198,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7efcdcf-30d9-5231-b915-19f27ae61328@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270101T000000Z
 SUMMARY:Silvester Klubnacht · Berghain
-LOCATION:Berghain\, Am Wriezener Bahnhof 20\, 10243 Berlin
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/?date=2026-12-31
-URL:https://www.siegessaeule.de/termine/?date=2026-12-31
+DESCRIPTION:Club | Berghain · ABS8LUTE\, Amanda Mussi\, BLANKA\, Chami\, F
+ iedel\, Kangding Ray\, Luke Slater\, Marie-Julie\, Norman Nodge\, Ogazón\
+ , Olivia Mendez\, Rosati\, Roulita\, Rødhåd Panorama Bar André Galluzzi
+ \, BASHKKA\, CRYME\, Edward\, Gabrielle Kwarteng\, Marie Montexier\, Mike 
+ Starr\, nd_baumecker\, Oracy\, Pancratio\, Radio Slave\, Sedef Adasï\, Vi
+ rginia\, Yamour XXX-Floor Bell Towers\, Boys' Shorts\, Budino\, Cormac\, C
+ urses\, I-F\, Kidcat B2B Broccoli\, Kittin & The Hacker\, PARAMIDA\, Prom 
+ Night\, Soundstream Elektroakustischer Salon Efdemin Live\, JakoJako Live\
+ , Tobias. Live\, after/Schneider\, BANU\, Christian AB\, Dorisburg\, Jeena
+ \, MXD\, Nick Höppner\, Thaïs\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:7101ca2b-93b4-59df-a628-3ddb4408da24@faglife.invalid
@@ -1471,17 +1532,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6299458d-677a-5d43-b29a-98cde1c5be36@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270102T225900Z
 SUMMARY:Erste Klubnacht · Berghain
-LOCATION:Berghain\, Am Wriezener Bahnhof 20\, 10243 Berlin
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/klubnacht-0127-
- 1/2027-01-02/23%3A59/
-URL:https://www.siegessaeule.de/termine/clubs/klubnacht-0127-1/2027-01-02/2
- 3%3A59/
+DESCRIPTION:Club | Berghain · Altinbas\, Amotik\, GiGi FM\, Phase Fatale\,
+  Pink Concrete\, Rene Wise\, Steffi Panorama Bar Blasha & Allatt\, Cinthie
+  B2B Meat\, Fadi Mohem\, Gerd Janson\, Ian Pooley\, Ryan Elliott XXX-Floor
+  Boris\, Sound Metaphors DJs\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2e1b1094-5c51-5de5-b4d8-aa794227e32c@faglife.invalid
@@ -1534,6 +1597,19 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:65b49dda-b888-595b-a87f-c7e4e6b605db@faglife.invalid
+DTSTART:20270103T163000Z
+SUMMARY:Fakt! · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Femdom\nhttps://www.siegessaeule.de/termin
+ e/sex/
+URL:https://www.siegessaeule.de/termine/sex/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:2cd4f56c-e857-5d49-800f-621e19bd86fe@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270103T170000Z
@@ -1578,17 +1654,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:978c86d0-c0fe-5b09-a133-4ab94974e6a2@faglife.invalid
-DTSTAMP:20261226T054806Z
-DTSTART:20270103T210000Z
+DTSTAMP:20261227T170219Z
+DTSTART:20270103T190000Z
 SUMMARY:Sunny Night · Hafen
-LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+LOCATION:Hafen\, Motzstraße 19\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/hafen-sunny-night
- -26/2027-01-03/22%3A00/
-URL:https://www.siegessaeule.de/termine/bars/hafen-sunny-night-26/2027-01-0
- 3/22%3A00/
+DESCRIPTION:Bar | Disco\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:2053055c-b777-5586-b55d-150143446e31@faglife.invalid
@@ -1617,6 +1692,20 @@ URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-boxhopping-kar
  aoke-25/2027-01-04/18%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:519c6e6f-85e3-5781-8ca6-e3909f7ddc1b@faglife.invalid
+DTSTART:20270104T170000Z
+SUMMARY:Blue Monday Chillout · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode\nhttps://www.siegessaeule.d
+ e/termine/sex/
+URL:https://www.siegessaeule.de/termine/sex/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:597ee82f-8593-5e41-920d-677dadfdd07d@faglife.invalid
@@ -1657,6 +1746,32 @@ DESCRIPTION:Bar\nhttps://www.gay-party.de/berlin/upcoming
 URL:https://www.gay-party.de/berlin/upcoming
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec482e34-781a-54cb-b40c-03a242cc8e9c@faglife.invalid
+DTSTART:20270104T190000Z
+SUMMARY:Naked and Underwear Party · The JAXX
+LOCATION:The JAXX\, Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/
+URL:https://www.siegessaeule.de/termine/sex/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:64b33ff3-e2d0-5c88-a65d-5f4d6778ac05@faglife.invalid
+DTSTART:20270105T110000Z
+SUMMARY:Cum & Fuck · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/cum
+ -fuck/2027-01-05/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/cum-fuck/2027-01-05/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:04840a2f-4484-5b37-bec6-642134f1f19e@faglife.invalid
@@ -1713,6 +1828,35 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:524d375f-15bd-54e6-a229-4fe9c1d953c4@faglife.invalid
+DTSTART:20270105T180000Z
+SUMMARY:SM am Dienstag · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetish welcome\nhttps://www.siege
+ ssaeule.de/termine/sex/sm-am-dienstag-25/2027-01-05/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sm-am-dienstag-25/2027-01-05/19
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d0479bb8-aa86-5247-a7d4-33485d23e77d@faglife.invalid
+DTSTART:20270105T180000Z
+SUMMARY:Change your Gender · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/cha
+ nge-your-gender/2027-01-05/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/change-your-gender/2027-01-05/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:9aa99f4f-c2a9-5bbe-9645-db1bb76b46ed@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270105T190000Z
@@ -1740,6 +1884,60 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:a771b3ba-c384-5cbf-9cfc-1b5d566ed313@faglife.invalid
+DTSTART:20270105T200000Z
+SUMMARY:FLINTA* · Möbel Olfe · Goth Night
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Goth Night\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e86c628a-d178-5d62-9e57-fbec2f987fcd@faglife.invalid
+DTSTART:20270106T110000Z
+SUMMARY:Kinotag · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/kinotag/2027-01-06/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/kinotag/2027-01-06/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:743b13ba-8e81-56fa-bfdd-0f0291ad568a@faglife.invalid
+DTSTART:20270106T150000Z
+SUMMARY:youngStars · Der Boiler
+LOCATION:Der Boiler\, Mehringdamm 34\, 10961 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/boi
+ ler-youngstars-25/2027-01-06/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/boiler-youngstars-25/2027-01-06
+ /16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3a806c-df87-5ff5-80f4-56bf06f4ecb4@faglife.invalid
+DTSTART:20270106T150000Z
+SUMMARY:After Work · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/aft
+ er-work-boese-buben-26/2027-01-06/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/after-work-boese-buben-26/2027-
+ 01-06/16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:afec47af-af62-5071-9a32-ea1f94715614@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270106T160000Z
@@ -1750,6 +1948,18 @@ DESCRIPTION:Bar\nhttps://www.gay-party.de/berlin/upcoming
 URL:https://www.gay-party.de/berlin/upcoming
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d459b55-2fff-5500-bbe7-52c3255f6640@faglife.invalid
+DTSTART:20270106T160000Z
+SUMMARY:Tipsy Lesbian Wednesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/
+URL:https://www.siegessaeule.de/termine/bars/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:83b342c9-367a-5af4-9f49-0eae93193f73@faglife.invalid
@@ -1776,6 +1986,49 @@ DESCRIPTION:Bar\nhttps://www.gay-party.de/berlin/upcoming
 URL:https://www.gay-party.de/berlin/upcoming
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6e6798-71dd-5e9d-a274-dae875365dbc@faglife.invalid
+DTSTART:20270106T180000Z
+SUMMARY:Ajpnia am Mittwoch · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-mittwoch/2027-01-06/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-mittwoch/2027-01-06/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5629c8-010d-560c-88b5-3c280fac0f8e@faglife.invalid
+DTSTART:20270106T180000Z
+SUMMARY:Fuck with the Unknown · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/fuck-with-unknown-manner-in-masken/2027-01-06/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fuck-with-unknown-manner-in-mas
+ ken/2027-01-06/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f6dc859b-4859-541f-85bc-9eb1d4f011a9@faglife.invalid
+DTSTART:20270106T180000Z
+SUMMARY:JaSMin Berlin · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/jas
+ min-berlin-24/2027-01-06/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/jasmin-berlin-24/2027-01-06/19%
+ 3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:927657aa-8b3a-569e-9843-c91707b042b4@faglife.invalid
@@ -1819,6 +2072,35 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:8fe4869a-525d-5ed4-a89b-d12b31168a29@faglife.invalid
+DTSTART:20270107T110000Z
+SUMMARY:Knock up @XXL · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/kno
+ ck-upxxl/2027-01-07/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/knock-upxxl/2027-01-07/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7692ba66-103f-56eb-8f5c-5531bdd954ac@faglife.invalid
+DTSTART:20270107T170000Z
+SUMMARY:Red Butts · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetish welcome\nhttps://www.siege
+ ssaeule.de/termine/sex/red-butts-24/2027-01-07/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/red-butts-24/2027-01-07/18%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:9919fb08-1017-53ba-a274-e659e312918f@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270107T180000Z
@@ -1843,6 +2125,34 @@ URL:https://www.siegessaeule.de/termine/bars/tipsy-jukebox-launch-party/202
  7-01-07/19%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:884b37da-0a7f-5fe9-ba8a-3d160b851478@faglife.invalid
+DTSTART:20270107T180000Z
+SUMMARY:Poly / Pan Experience - Bi Plus Night · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/bi-
+ plus-night/2027-01-07/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/bi-plus-night/2027-01-07/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:622b01c2-1ca4-5417-a48d-ef3e22aa016b@faglife.invalid
+DTSTART:20270107T180000Z
+SUMMARY:Eisensteig Fetish Night · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/eis
+ enstein-fetish-night-1025/2027-01-07/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/eisenstein-fetish-night-1025/20
+ 27-01-07/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:18b08551-8334-5bce-bd2c-5216cbcd2e27@faglife.invalid
@@ -1903,30 +2213,30 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97cdfa11-2e6e-5d20-b569-c6829f832dcb@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270107T200000Z
 SUMMARY:Naked Sex Party · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:8102dd7d-ca58-5618-a8d1-bc0c3bb1ca81@faglife.invalid
-DTSTAMP:20261226T054806Z
-DTSTART:20270107T203000Z
+DTSTAMP:20261227T170219Z
+DTSTART:20270107T200000Z
 SUMMARY:Schwulenschubsen · Möbel Olfe · HGR
-LOCATION:Möbel Olfe\, Reichenberger Straße 177\, 10999 Berlin
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/olfe-schwulenschu
- bsen-dj-hgr/2027-01-07/21%3A30/
-URL:https://www.siegessaeule.de/termine/bars/olfe-schwulenschubsen-dj-hgr/2
- 027-01-07/21%3A30/
+DESCRIPTION:Bar | HGR\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:0f8b565a-686d-5f1f-9ef9-9538bf9b013b@faglife.invalid
@@ -2040,32 +2350,89 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:9a8ed73d-7417-5cae-82d4-ac01aec2fa5f@faglife.invalid
+DTSTART:20270108T190000Z
+SUMMARY:Friday Fist · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fri
+ day-fist/2027-01-08/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/friday-fist/2027-01-08/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:482b4e85-2df8-50a6-8b1f-b247de6574ca@faglife.invalid
+DTSTART:20270108T190000Z
+SUMMARY:Sneakfreaxx@Sport-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Sportswear & Sneakers\, no FF\nhttps:/
+ /www.siegessaeule.de/termine/sex/buben-sportclub-sneakfreaxx/2027-01-08/20
+ %3A00/
+URL:https://www.siegessaeule.de/termine/sex/buben-sportclub-sneakfreaxx/202
+ 7-01-08/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:6edf780f-abef-5124-9906-f5fa8e5aaed6@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270108T200000Z
 SUMMARY:Lab.dance · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
-CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/labdance-24/202
- 7-01-08/21%3A00/
-URL:https://www.siegessaeule.de/termine/clubs/labdance-24/2027-01-08/21%3A0
- 0/
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | DJs · Cormac\, Lucas Aba
+ di | Einlass 21:00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:f4c6437f-7903-5b2e-aaed-d0251000b10e@faglife.invalid
+DTSTART:20270108T200000Z
+SUMMARY:Faggots* & their Friends · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fag
+ s-and-friends/2027-01-08/21%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fags-and-friends/2027-01-08/21%
+ 3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b1db3a-b83f-5e20-810a-566b04f872c5@faglife.invalid
+DTSTART:20270108T200000Z
+SUMMARY:Erotik-Party · AHA-Berlin e. V.
+LOCATION:AHA-Berlin e.V.\, Monumentenstraße 13\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/die
+ -erotikparty/2027-01-08/21%3A00/
+URL:https://www.siegessaeule.de/termine/sex/die-erotikparty/2027-01-08/21%3
+ A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5189b42d-6b15-52ea-9dc8-6db97f598433@faglife.invalid
-DTSTAMP:20261226T054806Z
-DTSTART:20270108T203000Z
+DTSTAMP:20261227T170219Z
+DTSTART:20270108T210000Z
 SUMMARY:Freitag in der Olfe · Möbel Olfe · Mars 010C b2b SXCL
-LOCATION:Möbel Olfe\, Reichenberger Straße 177\, 10999 Berlin
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
 CATEGORIES:Bar
-DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/freitag-in-der-ol
- fe-dj-mars-010c-b2b-sxcl/2027-01-08/21%3A30/
-URL:https://www.siegessaeule.de/termine/bars/freitag-in-der-olfe-dj-mars-01
- 0c-b2b-sxcl/2027-01-08/21%3A30/
+DESCRIPTION:Bar | Mars 010C b2b SXCL\nhttps://www.moebel-olfe.de/programm.p
+ hp
+URL:https://www.moebel-olfe.de/programm.php
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:c011c065-f4d3-538a-a3e3-43b5bf787224@faglife.invalid
@@ -2097,56 +2464,919 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:420e2230-7cd7-542a-9f32-2a289ae765ee@faglife.invalid
+DTSTART:20270109T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-09/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-09/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2a7d1431-cc30-54c8-bb1e-3f77386ad439@faglife.invalid
+DTSTART:20270109T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-09/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-09/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:de68df05-86b6-5e87-8186-115ac6daea9c@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270109T180000Z
 SUMMARY:Hot & Sexy – After Thirty · SO36
 LOCATION:SO36\, Oranienstraße 190\, 10999 Berlin
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-09-hot-sexy-after
- -thirty.html
-URL:https://www.gay-party.de/berlin/2027-01-09-hot-sexy-after-thirty.html
+DESCRIPTION:Club | DJs Anat\, Vanessa\, Rike Rainbow | 30+ · Dykes* & Lesb
+ ians\nhttps://www.siegessaeule.de/termine/clubs/mikropol-hot-sexy-after-th
+ irty/2027-01-09/19%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/mikropol-hot-sexy-after-thirt
+ y/2027-01-09/19%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5f0a03-dd27-5219-9808-9aa6004528c1@faglife.invalid
+DTSTART:20270109T183000Z
+SUMMARY:Drag me to the 80s · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/drag-to-the-80s/2
+ 027-01-09/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/drag-to-the-80s/2027-01-09/19%
+ 3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:12e5d67c-cfbd-5101-8e81-90451f00dac6@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Red Light Disco · KitKatClub
+LOCATION:KitKatClub\, Köpenicker Str. 76\, 10179 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs by queer crews haus of audacity & Octopussies\nhttps
+ ://www.siegessaeule.de/termine/clubs/red-light-disco/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/red-light-disco/2027-01-09/20
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1d82887d-5627-577c-8a7f-662b44127dd0@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Kantastique · Keglerheim Neukölln
+LOCATION:Keglerheim Neukölln\, Mareschstraße 6\, 12055 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Karlie Kant\nhttps://www.siegessaeule.de/termin
+ e/bars/keglerheim-neuk%C3%B6lln-kantastique-0125/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/keglerheim-neuk%C3%B6lln-kanta
+ stique-0125/2027-01-09/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bff96c99-a3ad-5345-8008-842cc743b8dc@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Drinks.Drag.Dance · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Candy Cockwell\nhttps://www.siegessaeule.de/termine/ba
+ rs/ilosbar-drinksdragdance-25/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-drinksdragdance-25/202
+ 7-01-09/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b31a7c2d-70be-51e5-b6c9-fbc974cf8d3a@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Ajpnia am Samstag · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-samstag/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-samstag/2027-01-09/20
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c69fdac5-0e4f-5d13-a0e2-0fc7bcad363f@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Rimm-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: naked\, underwear\, sportswear\, chaps
+ \nhttps://www.siegessaeule.de/termine/sex/rimm-club/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/rimm-club/2027-01-09/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e4a7bb99-e093-5df8-be9c-c70c96456ca5@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:F*ckable · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fck
+ able/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fckable/2027-01-09/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:589fbcae-e589-5a7f-abbf-8cd970bb0eda@faglife.invalid
+DTSTART:20270109T190000Z
+SUMMARY:Sodom & Gomorrha · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sod
+ om-gomorrha-24/2027-01-09/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sodom-gomorrha-24/2027-01-09/20
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5f6161a6-a456-517a-9db0-9853ed1dba72@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270109T210000Z
 SUMMARY:Fausthouse · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:7e099d2e-605a-5d39-9bfc-4e0bdc39fc44@faglife.invalid
+DTSTART:20270109T210000Z
+SUMMARY:jane d · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7b1dd495-9273-5689-b91b-aebaca37f85b@faglife.invalid
+DTSTART:20270109T210000Z
+SUMMARY:Girls Town · Gretchen
+LOCATION:Gretchen\, Obentrautstraße 19-21\, 10963 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs Lenki Balboa\, Lennox\, Mala u. a. | FLINTA*\nhttps:
+ //www.siegessaeule.de/termine/clubs/girls-town-clubnacht-0127/2027-01-09/2
+ 2%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/girls-town-clubnacht-0127/202
+ 7-01-09/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a202340e-1f16-540d-a93b-805ca15d7835@faglife.invalid
+DTSTART:20270109T210000Z
+SUMMARY:12 Inch · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Herr von Keil\nhttps://www.siegessaeule.de/termine/bar
+ s/gf114-12-inch-25/2027-01-09/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-12-inch-25/2027-01-09/22
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4060a693-ff1b-55c8-bb15-87161d59129b@faglife.invalid
+DTSTART:20270109T220000Z
+SUMMARY:Diskostübchen – Disco\, D!cks and Dazzle · Ficken 3000
+LOCATION:Ficken 3000\, Urbanstr. 70\, 10967 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs Butty\, Mavin & Jacky-Oh Weinhaus\nhttps://www.siege
+ ssaeule.de/termine/clubs/ficken3000-diskostubchen-0127/2027-01-09/23%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/ficken3000-diskostubchen-0127
+ /2027-01-09/23%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:48b5069b-2020-5241-8c67-698ceb479095@faglife.invalid
+DTSTART:20270109T225900Z
+SUMMARY:Klubnacht · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Adlas\, Connor Wall\, Danya\, Juri Heidemann
+ \, Laura van Hal\, Nørbak\, Roseen\nhttps://www.berghain.berlin/de/progra
+ m/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9788f765-a32f-5399-9b16-a9f895c16f8e@faglife.invalid
+DTSTART:20270110T110000Z
+SUMMARY:Sunday Sex · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sun
+ day-sex/2027-01-10/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sunday-sex/2027-01-10/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cfdf0cb9-932f-55b6-9d25-8dc7da5b90f7@faglife.invalid
+DTSTART:20270110T140000Z
+SUMMARY:Fist-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\nhttps://www.siegessaeule.de/termin
+ e/sex/fist-club-24/2027-01-10/15%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fist-club-24/2027-01-10/15%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ca1e316d-5ddc-5d38-b8da-6240152bb0c7@faglife.invalid
+DTSTART:20270110T143000Z
+SUMMARY:Bi+ Kaffeeklatsch · Das Hoven
+LOCATION:Das Hoven\, Pflügerstraße 19\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by BiBerlin e. V.\nhttps://www.siegessaeule.de/ter
+ mine/bars/bi-kaffeeklatsch-im-biergarten-1125/2027-01-10/15%3A30/
+URL:https://www.siegessaeule.de/termine/bars/bi-kaffeeklatsch-im-biergarten
+ -1125/2027-01-10/15%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8f4cc253-fec0-5312-9ab5-2c7a86591006@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270110T150000Z
 SUMMARY:Sportswear · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · sportswear | Einlass 16:00–
+ 18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:7611acb4-7053-54b9-b396-2597d920d140@faglife.invalid
+DTSTART:20270110T150000Z
+SUMMARY:Honey & Spice · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/hon
+ ey-spice-25/2027-01-10/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/honey-spice-25/2027-01-10/16%3A
+ 00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d8b89608-c605-591d-a072-15ee6fa49ea9@faglife.invalid
+DTSTART:20270110T170000Z
+SUMMARY:Siblinx · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Lau & Foxglove | FLINTA*\nhttps://www.siegessae
+ ule.de/termine/bars/tipsy-bear-siblinx-25/2027-01-10/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-siblinx-25/2027-01-
+ 10/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0efea349-6ca6-5b1a-8b22-0c51151399c1@faglife.invalid
+DTSTART:20270110T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-10/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-10/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:26104b4d-d582-5966-b36d-987bbbbccf38@faglife.invalid
+DTSTART:20270110T170000Z
+SUMMARY:Happy Sunday · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/happy-
+ sunday-boyberry-25/2027-01-10/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/happy-sunday-boyberry-25/2027-
+ 01-10/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:13f53c68-4237-570b-a8b3-d0551d1ea7ff@faglife.invalid
+DTSTART:20270110T180000Z
+SUMMARY:Bi-Boy-Bang · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/bi-
+ boy-bang-24/2027-01-10/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/bi-boy-bang-24/2027-01-10/19%3A
+ 00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:97fdf2b3-fb79-5304-88e3-ee098b686af0@faglife.invalid
+DTSTART:20270110T183000Z
+SUMMARY:Buletten Bingo mit Amby Valente · Eschschloraque
+LOCATION:Eschschloraque\, Rosenthaler Str. 39\, 10178 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/buletten-bingo-mi
+ t-amby-valente/2027-01-10/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/buletten-bingo-mit-amby-valent
+ e/2027-01-10/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9526e681-d0ef-5f48-9f15-cbf5e6bf67ee@faglife.invalid
+DTSTART:20270110T190000Z
+SUMMARY:Sunny Night · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:eadb3e73-6d4b-5a37-9911-930071780a11@faglife.invalid
+DTSTART:20270111T110000Z
+SUMMARY:Fuckin' Monday · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fuc
+ kin-monday/2027-01-11/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fuckin-monday/2027-01-11/12%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a94e7bdf-6532-58e1-bce5-6186105d63d5@faglife.invalid
+DTSTART:20270111T170000Z
+SUMMARY:Boxhopping Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/monster-ronsons-b
+ oxhopping-karaoke-25/2027-01-11/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-boxhopping-kar
+ aoke-25/2027-01-11/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:282ef99c-f83b-59c3-9527-c23614834d26@faglife.invalid
+DTSTART:20270111T180000Z
+SUMMARY:Naked Monday · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/naked-monday/2027
+ -01-11/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/naked-monday/2027-01-11/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:756d6961-bbd2-5667-ae86-02be35755898@faglife.invalid
+DTSTART:20270111T180000Z
+SUMMARY:Drag Roulette · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/silver-future-dra
+ g-roulette/2027-01-11/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/silver-future-drag-roulette/20
+ 27-01-11/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:93368070-9949-577a-8f61-c868dae5ebef@faglife.invalid
+DTSTART:20270111T183000Z
+SUMMARY:The Tipsy Bear Quiz · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Nichole & DJ Frankie\, Surprises and a roll ove
+ r jackpot\nhttps://www.siegessaeule.de/termine/bars/tipsy-bear-the-tipsy-b
+ ear-quiz/2027-01-11/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-the-tipsy-bear-quiz
+ /2027-01-11/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:60659817-22b3-59f0-ad89-50022ccfa160@faglife.invalid
+DTSTART:20270111T190000Z
+SUMMARY:Breast Friends: A benefit for Akynos · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-breast
+ -friends-a-benefit-for-akynos-0127/2027-01-11/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-breast-friends-a-be
+ nefit-for-akynos-0127/2027-01-11/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd4cff6-f58f-58d9-ac63-c39d23d85d38@faglife.invalid
+DTSTART:20270112T110000Z
+SUMMARY:Cum & Fuck · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/cum
+ -fuck/2027-01-12/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/cum-fuck/2027-01-12/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f7505249-c307-59c1-8a08-13c092afbe14@faglife.invalid
+DTSTART:20270112T160000Z
+SUMMARY:Tipsy Gay Tuesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Bingo ab 19:30 Uhr · anschließend DJ-Set\nhttps://www.s
+ iegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-12/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-12/
+ 17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5188dd-3f1e-5c9c-818b-cd14368d441d@faglife.invalid
+DTSTART:20270112T170000Z
+SUMMARY:Party Dyke's Karaoke Night · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | FLINTA*\nhttps://www.siegessaeule.de/termine/bars/party-d
+ ykes-karaoke-night/2027-01-12/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/party-dykes-karaoke-night/2027
+ -01-12/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe04bbf-3efd-5a00-a4e0-4c58aee187ba@faglife.invalid
+DTSTART:20270112T170000Z
+SUMMARY:Lights Out & Youngsters Tag U30 · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/lights
+ -out-youngsters-boyberry-25/2027-01-12/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/lights-out-youngsters-boyberry
+ -25/2027-01-12/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef6b4e1-afcb-5d3e-ac35-f418bfb00b6b@faglife.invalid
+DTSTART:20270112T180000Z
+SUMMARY:Kiezbingo · SO36
+LOCATION:SO36\, Oranienstraße 190\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/kiezbingo-0125/
+ 2027-01-12/19%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/kiezbingo-0125/2027-01-12/19%
+ 3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f198ffaf-292d-547f-ac44-5513ad2d5263@faglife.invalid
+DTSTART:20270112T180000Z
+SUMMARY:Zoe's Salon · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/zoe
+ s-salon-reloaded/2027-01-12/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/zoes-salon-reloaded/2027-01-12/
+ 19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ae64f7eb-ad14-550e-a0e9-c005077f8fc6@faglife.invalid
+DTSTART:20270112T200000Z
+SUMMARY:FLINTA* · Möbel Olfe · Organza
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Organza\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b2ec95ea-6fc9-53d1-8530-0b44228089f8@faglife.invalid
+DTSTART:20270112T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-12/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-12/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f3c8b7f4-e2fa-52ec-8294-c3d7cd90d0c3@faglife.invalid
+DTSTART:20270113T110000Z
+SUMMARY:Kinotag · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/kinotag/2027-01-13/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/kinotag/2027-01-13/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:16aeba64-27b7-5137-a31c-1c54fdae3b2a@faglife.invalid
+DTSTART:20270113T150000Z
+SUMMARY:After Work · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/aft
+ er-work-boese-buben-26/2027-01-13/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/after-work-boese-buben-26/2027-
+ 01-13/16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:354400c6-81d0-521a-a206-0c954e2406db@faglife.invalid
+DTSTART:20270113T160000Z
+SUMMARY:Tipsy Lesbian Wednesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ from 22:00\nhttps://www.siegessaeule.de/termine/bars/t
+ ipsy-lesbian-wednesdays-25/2027-01-13/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-lesbian-wednesdays-25/20
+ 27-01-13/17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:765374ad-65d1-5153-92bd-73947654acdc@faglife.invalid
+DTSTART:20270113T173000Z
+SUMMARY:Playfight Playground · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Comfortable\nhttps://www.siegessaeule.
+ de/termine/sex/playfight-playground/2027-01-13/18%3A30/
+URL:https://www.siegessaeule.de/termine/sex/playfight-playground/2027-01-13
+ /18%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4de607da-60cd-5a4b-a5da-9d75c468ca31@faglife.invalid
+DTSTART:20270113T180000Z
+SUMMARY:Pansy's Playhouse · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-pansys
+ -playhouse-corazon/2027-01-13/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-pansys-playhouse-co
+ razon/2027-01-13/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:40db7346-7881-5fa9-8c19-b03d01813b24@faglife.invalid
+DTSTART:20270113T180000Z
+SUMMARY:Ajpnia am Mittwoch · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-mittwoch/2027-01-13/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-mittwoch/2027-01-13/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4881c8d4-ca0d-5a26-8f53-6a3066c667fc@faglife.invalid
+DTSTART:20270113T190000Z
+SUMMARY:Amby's Hitparade · Brüsseler Eck
+LOCATION:Brüsseler Eck\, Brüsseler Str. 5\, 13353 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Drag Queen Amby Valente\nhttps://www.siegessaeu
+ le.de/termine/bars/bruessler-eck-ambys-hitparade-27/2027-01-13/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/bruessler-eck-ambys-hitparade-
+ 27/2027-01-13/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:76b6cb9a-00b2-5fda-97ea-eebce7236875@faglife.invalid
+DTSTART:20270113T190000Z
+SUMMARY:Bingo mit Margot Schlönzke · Segunda Casa
+LOCATION:Segunda Casa\, Eisenacher Straße 2\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/bingo-mit-margot-
+ schl%C3%B6nzke/2027-01-13/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/bingo-mit-margot-schl%C3%B6nzk
+ e/2027-01-13/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1b36ac35-d458-58bc-a483-e1800d2ea4e2@faglife.invalid
+DTSTART:20270113T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-13/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-13/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cde0d4f6-8da9-597a-bc55-9b6255953193@faglife.invalid
+DTSTART:20270113T210000Z
+SUMMARY:Noche Latina · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-noche-latina-dj-tba/2027-01-13/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-noche-latina-dj-tba/2
+ 027-01-13/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1650ce4d-d236-58d2-a2ba-324c23e33e34@faglife.invalid
+DTSTART:20270114T110000Z
+SUMMARY:Knock up @XXL · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/kno
+ ck-upxxl/2027-01-14/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/knock-upxxl/2027-01-14/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6f83774b-9f08-5ca1-a365-a4b98678778d@faglife.invalid
+DTSTART:20270114T170000Z
+SUMMARY:TIN + Friends · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetisch willkommen\nhttps://www.s
+ iegessaeule.de/termine/sex/tin-friends-25/2027-01-14/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/tin-friends-25/2027-01-14/18%3A
+ 00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa951d4-1822-5e71-92e0-a518f09fc402@faglife.invalid
+DTSTART:20270114T180000Z
+SUMMARY:Suck-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Bläser tragen weiße Socken\nhttps://
+ www.siegessaeule.de/termine/sex/suck-club-24/2027-01-14/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/suck-club-24/2027-01-14/19%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1a9d1e-5b9e-5945-8679-c670019752ea@faglife.invalid
+DTSTART:20270114T180000Z
+SUMMARY:Trans & Friends · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/tra
+ ns-and-friends/2027-01-14/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/trans-and-friends/2027-01-14/19
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c1e43275-c9ea-5995-8f60-47c40eabb389@faglife.invalid
+DTSTART:20270114T183000Z
+SUMMARY:Diva Karaoke · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Lady Dina\nhttps://www.siegessaeule.de/termine/
+ bars/tipsy-bear-diva-karaoke-25/2027-01-14/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-diva-karaoke-25/202
+ 7-01-14/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0da92339-05a6-5414-9d09-071d9bea8f1d@faglife.invalid
+DTSTART:20270114T190000Z
+SUMMARY:Live Performance: Pelusia · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-pelusi
+ a-0127/2027-01-14/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-pelusia-0127/2027-0
+ 1-14/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3830044b-b3d5-5338-866d-dc97db023a48@faglife.invalid
+DTSTART:20270114T190000Z
+SUMMARY:Dragshow mit Anesha · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Drag Queen Anesha\nhttps://www.siegessaeule.de/
+ termine/bars/ilosbar-dragshow-mit-anesha/2027-01-14/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dragshow-mit-anesha/20
+ 27-01-14/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a54f4c-d3b7-57a4-a02d-6ac1fbc13253@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270114T200000Z
 SUMMARY:Naked Sex Party · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:d56704aa-285e-5db7-b87b-4c4cdc5e8099@faglife.invalid
+DTSTART:20270114T200000Z
+SUMMARY:Schwulenschubsen · Möbel Olfe · Maksitaksi
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Maksitaksi\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:677c1a6a-1878-5ddc-8b45-2d2ddd0bf762@faglife.invalid
+DTSTART:20270114T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-14/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-14/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c07a0702-0e01-56fc-9bb3-0f3f3bf8c1c5@faglife.invalid
+DTSTART:20270114T210000Z
+SUMMARY:REVERSE · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Säule · Anna Z. Live\, Key Clef Live\, Desireè\, Iree
+ n Amnes\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:665e0e82-326d-5235-8fa4-4987de41dc7b@faglife.invalid
+DTSTART:20270114T210000Z
+SUMMARY:Next Up! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-next-up-dj-tba/2027-01-14/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-next-up-dj-tba/2027-0
+ 1-14/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:45a6d5ad-40da-5c8d-a51b-c69b774fec58@faglife.invalid
+DTSTART:20270114T210000Z
+SUMMARY:Abyond Playground · Paloma Bar
+LOCATION:Paloma Bar\, Skalitzer Str. 135\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs: Franz Alice Stern\, Matteo Gamba\, Rina Katen u. a.
+ \nhttps://www.siegessaeule.de/termine/clubs/paloma-abyond-playground/2027-
+ 01-14/22%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/paloma-abyond-playground/2027
+ -01-14/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:8318e86c-f3c1-5160-b81b-d18e54fc07cd@faglife.invalid
@@ -2162,6 +3392,215 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:403dfbe6-dd38-567d-a93b-2b20863e8643@faglife.invalid
+DTSTART:20270115T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-15/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-15/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3f2ff91d-5ea3-5849-8447-c21dedbe3d32@faglife.invalid
+DTSTART:20270115T180000Z
+SUMMARY:Super Drag Bingo – Neujahrs Edition · SUPER Westberlin
+LOCATION:SUPER Westberlin\, Bundesallee 161\, 10715 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Peggy Backyard\nhttps://www.siegessaeule.de/ter
+ mine/bars/super-westberlin-super-bingo-0127/2027-01-15/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/super-westberlin-super-bingo-0
+ 127/2027-01-15/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7805b1dd-1370-58e6-8f24-edd3103fe03a@faglife.invalid
+DTSTART:20270115T180000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-15/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-15/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c49302ee-aa2f-5eb0-a5c3-3d327a2fb855@faglife.invalid
+DTSTART:20270115T183000Z
+SUMMARY:Slaysians by Vivienne Lovecraft · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/slaysians-0225/20
+ 27-01-15/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/slaysians-0225/2027-01-15/19%3
+ A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0b18f1a0-6afb-598e-a0a0-b99d017671a4@faglife.invalid
+DTSTART:20270115T183000Z
+SUMMARY:Bi+ FLINTA* Meet-up · B-Lage
+LOCATION:B-Lage\, Mareschstraße 1\, 12055 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by BiBerlin e. V. | FLINTA*\nhttps://www.siegessae
+ ule.de/termine/bars/bi-flinta-stammtisch-24/2027-01-15/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/bi-flinta-stammtisch-24/2027-0
+ 1-15/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4cfa6d-96cd-5121-851e-204b757e6288@faglife.invalid
+DTSTART:20270115T190000Z
+SUMMARY:Others to the Front · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-others
+ -to-the-front-0127/2027-01-15/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-others-to-the-front
+ -0127/2027-01-15/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b9074b-72a2-58e1-a026-1b3eeb8541d1@faglife.invalid
+DTSTART:20270115T190000Z
+SUMMARY:DJ Night · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/ilosbar-dj-night-
+ 27/2027-01-15/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dj-night-27/2027-01-15
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0b3136aa-238a-53bc-87b3-22b88c5747a3@faglife.invalid
+DTSTART:20270115T190000Z
+SUMMARY:Fist on Strap on · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fis
+ t-on-strap-on/2027-01-15/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fist-on-strap-on/2027-01-15/20%
+ 3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b9063b10-46af-53dc-aea2-760e0958531c@faglife.invalid
+DTSTART:20270115T190000Z
+SUMMARY:Feet-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Barfuß\, Flipflops\, Sneaks\nhttps://
+ www.siegessaeule.de/termine/sex/feet-club/2027-01-15/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/feet-club/2027-01-15/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:64924771-6345-5144-84b3-45dd3f297314@faglife.invalid
+DTSTART:20270115T200000Z
+SUMMARY:Herrenabend · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: strict | Men only\nhttps://www.siegess
+ aeule.de/termine/sex/herrenabend-23/2027-01-15/21%3A00/
+URL:https://www.siegessaeule.de/termine/sex/herrenabend-23/2027-01-15/21%3A
+ 00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:22c8c2a2-6b3d-5910-81c3-150b3fecfe19@faglife.invalid
+DTSTART:20270115T210000Z
+SUMMARY:Daddy Meets Twink · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a4912e2c-9d1a-50f3-a050-4e64d9409a71@faglife.invalid
+DTSTART:20270115T210000Z
+SUMMARY:Abdul b2b Serhat · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6f88a09c-a9b8-5704-b21b-48930fe37ff4@faglife.invalid
+DTSTART:20270115T210000Z
+SUMMARY:Permanent Vacation · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Panorama Bar · I:Cube Live\, Benjamin Fröhlich\, Curse
+ s\, DJ Subaru\, Enrica Falqui\, Leon Vynehall\, Make A Dance\nhttps://www.
+ berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0e495fb5-35e2-5f76-b464-74237c6e86a3@faglife.invalid
+DTSTART:20270115T210000Z
+SUMMARY:House of Disco · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Mavin\nhttps://www.siegessaeule.de/termine/bars/mavins
+ -house-of-disco/2027-01-15/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/mavins-house-of-disco/2027-01-
+ 15/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:554d3ece-86bf-5eef-8a89-c8238254b403@faglife.invalid
+DTSTART:20270115T210000Z
+SUMMARY:Flashback Friday – 5th Anniversary – Britney Special · Insomni
+ a
+LOCATION:Insomnia\, Alt-Tempelhof 17-19\, 12099 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/flashback-frida
+ y-0127/2027-01-15/22%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/flashback-friday-0127/2027-01
+ -15/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:ae8b8ffa-16a2-5980-8377-18062f461b36@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270115T220000Z
@@ -2174,56 +3613,887 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cf42f855-af40-5134-b11b-29b32446e5c8@faglife.invalid
+DTSTART:20270115T220000Z
+SUMMARY:Riff Rave · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Louis Beton\nhttps://www.siegessaeule.de/termine/bars/
+ hafen-riff-rave-luis-beton-accessdance/2027-01-15/23%3A00/
+URL:https://www.siegessaeule.de/termine/bars/hafen-riff-rave-luis-beton-acc
+ essdance/2027-01-15/23%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:847b8103-c7e5-584d-97ea-679123678f5b@faglife.invalid
+DTSTART:20270115T220000Z
+SUMMARY:Substation · Club AMT
+LOCATION:Club AMT\, Dircksenstraße 114\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/club-amt-substa
+ tion-0127/2027-01-15/23%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/club-amt-substation-0127/2027
+ -01-15/23%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b82e6976-9176-51ce-8b8a-cbd7020c53ec@faglife.invalid
+DTSTART:20270116T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-16/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-16/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:325b822e-665b-5be6-b064-35a435d3c186@faglife.invalid
+DTSTART:20270116T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-16/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-16/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:81e941d0-b42d-5676-a74d-aa6860710ff5@faglife.invalid
+DTSTART:20270116T183000Z
+SUMMARY:Cordova’s Freakshow · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-bear-freaks
+ how-25/2027-01-16/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-freakshow-25/2027-0
+ 1-16/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b86b061b-726c-539a-9488-e78bd1672d9c@faglife.invalid
+DTSTART:20270116T190000Z
+SUMMARY:Antina’s Spookwave · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Antina Christ\nhttps://www.siegessaeule.de/term
+ ine/bars/chez-pansy-antinas-spookwave/2027-01-16/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-antinas-spookwave/2
+ 027-01-16/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5f1accf8-d022-5b54-b127-1b0c2526ed0d@faglife.invalid
+DTSTART:20270116T190000Z
+SUMMARY:Ajpnia am Samstag – positHIV · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-samstag-24/2027-01-16/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-samstag-24/2027-01-16
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:176b042a-4f22-5a2e-8631-c201612f9166@faglife.invalid
+DTSTART:20270116T190000Z
+SUMMARY:Gute Nackt Party · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/die
+ -gute-nackt-party-24/2027-01-16/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/die-gute-nackt-party-24/2027-01
+ -16/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:947b3ea7-7e68-5197-b7fb-3956676cbd91@faglife.invalid
+DTSTART:20270116T190000Z
+SUMMARY:BöseBuben-Nacht · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/b%C
+ 3%B6sebuben-nacht-25/2027-01-16/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/b%C3%B6sebuben-nacht-25/2027-01
+ -16/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7b1334-716a-5558-8d08-32b88eaf90d8@faglife.invalid
+DTSTART:20270116T190000Z
+SUMMARY:Mixed U35 · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Angemessene Garderobe\nhttps://www.sie
+ gessaeule.de/termine/sex/mixed-u35/2027-01-16/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/mixed-u35/2027-01-16/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8723144e-4681-5384-b76d-dcaf97ae7a71@faglife.invalid
+DTSTART:20270116T200000Z
+SUMMARY:Dancing with Tears in your Eyes · SO36
+LOCATION:SO36\, Oranienstraße 190\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs Ed Raider\, Naked Zombie\nhttps://www.siegessaeule.d
+ e/termine/clubs/so36-dancing-with-tears-in-your-eyes-25/2027-01-16/21%3A00
+ /
+URL:https://www.siegessaeule.de/termine/clubs/so36-dancing-with-tears-in-yo
+ ur-eyes-25/2027-01-16/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:46d9adb0-8929-538d-ba2a-085a80591e5c@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270116T210000Z
 SUMMARY:Gummi · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · rubber | Einlass 22:00–24:0
+ 0\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:06735180-549d-5928-bfa4-591f6ebbc3e0@faglife.invalid
+DTSTART:20270116T210000Z
+SUMMARY:Miss Pinky vs Mr. Knister · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ebe30757-85f5-5f0b-be6c-06063449ceb2@faglife.invalid
+DTSTART:20270116T210000Z
+SUMMARY:PURPUR Vol. 2 · mikropol
+LOCATION:mikropol\, Nollendorfplatz 5\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Boothbunny\, Egoshooter 10000\, Melvin Hein live\nhttps:
+ //www.gay-party.de/berlin/2027-01-16-purpur-vol-2.html
+URL:https://www.gay-party.de/berlin/2027-01-16-purpur-vol-2.html
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTEND:20270117T050000Z
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8b27f7df-443b-5c66-bf97-c515088cf276@faglife.invalid
+DTSTART:20270116T210000Z
+SUMMARY:Slavic Vibes · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Sascha Gimpel\nhttps://www.siegessaeule.de/termine/bar
+ s/gf114-slavic-vibes-26/2027-01-16/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-slavic-vibes-26/2027-01-
+ 16/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f0b5ff3b-c268-52a3-a85f-944b0d2ad19b@faglife.invalid
+DTSTART:20270116T210000Z
+SUMMARY:Back to 80/90 · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Maloin\nhttps://www.siegessaeule.de/termine/bars/ilosb
+ ar-back-to-8090-27/2027-01-16/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-back-to-8090-27/2027-0
+ 1-16/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8733eae3-b12f-5e4f-a9f4-a472f016fa52@faglife.invalid
+DTSTART:20270116T210000Z
+SUMMARY:Disco To Go! · Paloma Bar
+LOCATION:Paloma Bar\, Skalitzer Str. 135\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs Soundstream\, Snow\nhttps://www.siegessaeule.de/term
+ ine/clubs/paloma-disco-to-go-0126/2027-01-16/22%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/paloma-disco-to-go-0126/2027-
+ 01-16/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7d03b284-b0b3-5b4e-862c-e0c774dac397@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270116T220000Z
 SUMMARY:Cheers Queers · Monarch
-LOCATION:Monarch\, Skalitzer Straße 134\, 10999 Berlin
+LOCATION:Monarch\, Skalitzer Str. 134\, 10999 Berlin
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-16-cheers-queers.
- html
-URL:https://www.gay-party.de/berlin/2027-01-16-cheers-queers.html
+DESCRIPTION:Club | DJs Amy Strong\, Konsi\, LCavaliero\nhttps://www.siegess
+ aeule.de/termine/clubs/monarch-cheers-queers-0127/2027-01-16/23%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/monarch-cheers-queers-0127/20
+ 27-01-16/23%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:e9dddf40-269b-5083-9bf7-5bacffbf7560@faglife.invalid
+DTSTART:20270116T225900Z
+SUMMARY:Klubnacht · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Anika Kunst\, Kwartz\, Len Faki\, Mary Yuzov
+ skaya\, Miia Magia\, Perfo\, Sev Dah Panorama Bar Alinka\, Budino\, Luigi 
+ Di Venere\, Majdolen\, Monkey Timers\, Omer\, Stathis\, Telephones\nhttps:
+ //www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d7fd63d1-d457-5d4b-a245-64cabdeb3401@faglife.invalid
+DTSTART:20270117T110000Z
+SUMMARY:Sunday Sex · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sun
+ day-sex/2027-01-17/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sunday-sex/2027-01-17/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ea6bc617-a764-50fa-b599-0841844e1cdb@faglife.invalid
+DTSTART:20270117T140000Z
+SUMMARY:Fist-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\nhttps://www.siegessaeule.de/termin
+ e/sex/fist-club-24/2027-01-17/15%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fist-club-24/2027-01-17/15%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:07f6635b-ac11-5e32-8f28-423e7afd493d@faglife.invalid
+DTSTART:20270117T140000Z
+SUMMARY:Playtime · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetisch welcome\nhttps://www.sieg
+ essaeule.de/termine/sex/playtime-23/2027-01-17/15%3A00/
+URL:https://www.siegessaeule.de/termine/sex/playtime-23/2027-01-17/15%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ea3a7d-24ba-53c4-8138-c447f40022bc@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270117T150000Z
 SUMMARY:Mask · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · mask | Einlass 16:00–18:00\
+ nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:0f9769b9-e4ff-5bbb-9c1b-f064fa699667@faglife.invalid
+DTSTART:20270117T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-17/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-17/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fd3f687b-3c26-50e0-b5bb-62f7d59a2548@faglife.invalid
+DTSTART:20270117T170000Z
+SUMMARY:Happy Sunday · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/happy-
+ sunday-boyberry-25/2027-01-17/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/happy-sunday-boyberry-25/2027-
+ 01-17/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1dfcdd49-5e3d-59de-bf6b-d9095e2429ea@faglife.invalid
+DTSTART:20270117T180000Z
+SUMMARY:Motor Fuck Special · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/mot
+ or-fuck-gay-special/2027-01-17/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/motor-fuck-gay-special/2027-01-
+ 17/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e43be2-3331-5a33-affa-9d899a859921@faglife.invalid
+DTSTART:20270117T183000Z
+SUMMARY:König · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Buba Sababa\nhttps://www.siegessaeule.de/termin
+ e/bars/tipsy-bear-konig-25/2027-01-17/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-konig-25/2027-01-17
+ /19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:430231d7-8db8-5aae-8dfb-fdb5f0e85111@faglife.invalid
+DTSTART:20270117T190000Z
+SUMMARY:Sunny Night · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1ba880d7-bf40-5494-b766-8da68e73ba42@faglife.invalid
+DTSTART:20270118T110000Z
+SUMMARY:Fuckin' Monday · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fuc
+ kin-monday/2027-01-18/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fuckin-monday/2027-01-18/12%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:853c9b88-3f32-595a-a476-71bb81eeb206@faglife.invalid
+DTSTART:20270118T170000Z
+SUMMARY:Boxhopping Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/monster-ronsons-b
+ oxhopping-karaoke-25/2027-01-18/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-boxhopping-kar
+ aoke-25/2027-01-18/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a565c8f7-23d5-5173-8a4e-5f3b0512812c@faglife.invalid
+DTSTART:20270118T170000Z
+SUMMARY:Blue Monday Chillout · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/blu
+ e-monday-chillout-0924/2027-01-18/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/blue-monday-chillout-0924/2027-
+ 01-18/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4c8a8d5e-8424-57a4-b4e4-dc58c754f957@faglife.invalid
+DTSTART:20270118T180000Z
+SUMMARY:Drag Open Stage · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/silverfuture-drag
+ -open-stage-26/2027-01-18/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/silverfuture-drag-open-stage-2
+ 6/2027-01-18/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6f4be228-37d5-5930-8251-784ecdfa88de@faglife.invalid
+DTSTART:20270118T180000Z
+SUMMARY:Naked Monday · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/naked-monday/2027
+ -01-18/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/naked-monday/2027-01-18/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:844dc445-e505-5425-9464-33b718692109@faglife.invalid
+DTSTART:20270118T183000Z
+SUMMARY:König · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Buba Sababa\nhttps://www.siegessaeule.de/termin
+ e/bars/tipsy-bear-konig-25/2027-01-18/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-konig-25/2027-01-18
+ /19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ad54014b-7342-5892-b627-a1a700a4f38b@faglife.invalid
+DTSTART:20270119T110000Z
+SUMMARY:Cum & Fuck · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/cum
+ -fuck/2027-01-19/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/cum-fuck/2027-01-19/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e8e0c6a5-f88c-52bf-a9a7-7a38d9d43230@faglife.invalid
+DTSTART:20270119T160000Z
+SUMMARY:Tipsy Gay Tuesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Bingo ab 19:30 Uhr · anschließend DJ-Set\nhttps://www.s
+ iegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-19/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-19/
+ 17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d01781fb-da79-5882-953a-ca57352cdcc9@faglife.invalid
+DTSTART:20270119T170000Z
+SUMMARY:Youngsters Tag U30 · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/youngs
+ ters-boyberry-25/2027-01-19/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/youngsters-boyberry-25/2027-01
+ -19/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:376b3ea7-5309-5cb3-a4bd-afb0f26d38d3@faglife.invalid
+DTSTART:20270119T180000Z
+SUMMARY:Queerbeet · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/que
+ erbeet/2027-01-19/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/queerbeet/2027-01-19/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7cd1c71c-1406-5087-b966-78f59d70b16c@faglife.invalid
+DTSTART:20270119T200000Z
+SUMMARY:FLINTA* · Möbel Olfe · DC Drea
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DC Drea\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:65766acd-d7ba-538f-8842-ae4a93c8345a@faglife.invalid
+DTSTART:20270119T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-19/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-19/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a8fbe1ad-4d65-597d-a5b4-0fd52400018b@faglife.invalid
+DTSTART:20270120T110000Z
+SUMMARY:Kinotag · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/kinotag/2027-01-20/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/kinotag/2027-01-20/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e11e77e2-1df3-5dea-a4a4-8aeb58aa3a0e@faglife.invalid
+DTSTART:20270120T150000Z
+SUMMARY:After Work · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/aft
+ er-work-boese-buben-26/2027-01-20/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/after-work-boese-buben-26/2027-
+ 01-20/16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:744991da-0b83-5123-aafd-25d415f73a53@faglife.invalid
+DTSTART:20270120T150000Z
+SUMMARY:youngStars · Der Boiler
+LOCATION:Der Boiler\, Mehringdamm 34\, 10961 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/boi
+ ler-youngstars-25/2027-01-20/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/boiler-youngstars-25/2027-01-20
+ /16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:436c561e-30a1-5568-a4e5-c191df677d2c@faglife.invalid
+DTSTART:20270120T160000Z
+SUMMARY:Tipsy Lesbian Wednesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ from 22:00\nhttps://www.siegessaeule.de/termine/bars/t
+ ipsy-lesbian-wednesdays-25/2027-01-20/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-lesbian-wednesdays-25/20
+ 27-01-20/17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:89e03716-1db3-5f93-8435-e3b7ea0d5d57@faglife.invalid
+DTSTART:20270120T160000Z
+SUMMARY:Love is in the Air! – Queer Flirt Night · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/silverfuture-love
+ -is-in-the-air-queer/2027-01-20/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/silverfuture-love-is-in-the-ai
+ r-queer/2027-01-20/17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e384020b-6303-5b83-9add-ba4cf176463b@faglife.invalid
+DTSTART:20270120T170000Z
+SUMMARY:20x20 & Noche Latina · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-20x20-noche-latina-27/2027-01-20/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-20x20-noche-latina-27
+ /2027-01-20/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0f648182-09cf-516c-87f1-517bd2ccb8b7@faglife.invalid
+DTSTART:20270120T180000Z
+SUMMARY:Pansy's Playhouse · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-pansys
+ -playhouse-corazon/2027-01-20/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-pansys-playhouse-co
+ razon/2027-01-20/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8836a66a-7927-5855-8e10-44a5302d531f@faglife.invalid
+DTSTART:20270120T180000Z
+SUMMARY:Ajpnia am Mittwoch · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-mittwoch/2027-01-20/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-mittwoch/2027-01-20/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b03ab415-1cd9-53fa-bfb7-d4f8a882643f@faglife.invalid
+DTSTART:20270120T183000Z
+SUMMARY:Musikbingo · Kleine Freiheit
+LOCATION:Kleine Freiheit\, Nansenstraße 31\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/kleine-freiheit-m
+ usikbingo/2027-01-20/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/kleine-freiheit-musikbingo/202
+ 7-01-20/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e242c738-df27-5480-a92d-f6ee8b5bf3e0@faglife.invalid
+DTSTART:20270120T190000Z
+SUMMARY:Share3 El-Haram · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Minu\nhttps://www.siegessaeule.de/termine/bars/
+ chez-pansy-share3-el-haram-0127/2027-01-20/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-share3-el-haram-012
+ 7/2027-01-20/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b7da803c-ed5f-5030-8b3b-0eb44caf2dcf@faglife.invalid
+DTSTART:20270120T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-20/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-20/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ff79002f-a6c1-5303-8fb8-13c17750ca2e@faglife.invalid
+DTSTART:20270121T110000Z
+SUMMARY:Knock up @XXL · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/kno
+ ck-upxxl/2027-01-21/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/knock-upxxl/2027-01-21/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:27790640-a56b-5548-bc22-59d7d6a56d7c@faglife.invalid
+DTSTART:20270121T170000Z
+SUMMARY:Fesselei Bondage Jam · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetisch welcome\nhttps://www.sieg
+ essaeule.de/termine/sex/fesselei-bondage-jam/2027-01-21/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fesselei-bondage-jam/2027-01-21
+ /18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b670f00c-9f28-51e6-861f-b5c78b24532f@faglife.invalid
+DTSTART:20270121T180000Z
+SUMMARY:Tipsy Thursday Karaoke · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-thursday-ka
+ raoke/2027-01-21/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-thursday-karaoke/2027-01
+ -21/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:42bbf93c-b0de-5f65-a6c0-3211834d913b@faglife.invalid
+DTSTART:20270121T180000Z
+SUMMARY:Tools‘n Toys · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/too
+ lsn-toys/2027-01-21/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/toolsn-toys/2027-01-21/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:40518d45-3ea2-58a4-bb94-2768510deae2@faglife.invalid
+DTSTART:20270121T180000Z
+SUMMARY:Bi in Balance · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/bi-
+ in-balance/2027-01-21/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/bi-in-balance/2027-01-21/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:848eba8e-2366-5bee-8562-cd2ed24da233@faglife.invalid
+DTSTART:20270121T190000Z
+SUMMARY:Cocktail Bingo · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Amy Strong\nhttps://www.siegessaeule.de/termine
+ /bars/cocktail-bingo-by-amy-strong-25/2027-01-21/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/cocktail-bingo-by-amy-strong-2
+ 5/2027-01-21/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:54c200ea-e533-5995-9e91-8385782b62bf@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270121T200000Z
 SUMMARY:Naked Sex Party · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:0e6ed1d0-4c81-5b40-90e5-43807a617ef0@faglife.invalid
+DTSTART:20270121T200000Z
+SUMMARY:Schwulenschubsen · Möbel Olfe · Daniel Wang
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Daniel Wang\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6a2cd25e-4dcb-51b1-8ed7-a2dbb58d1f7b@faglife.invalid
+DTSTART:20270121T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-21/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-21/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1e73fba0-5ce8-5de5-acef-90498c11c048@faglife.invalid
+DTSTART:20270121T200000Z
+SUMMARY:Lana Del Rave: A Prayer for Stove · Rollberg26
+LOCATION:Rollberg26\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Hosted by Nadav Kain\, all Lana all night\nhttps://www.s
+ iegessaeule.de/termine/clubs/lana-del-rave-0127/2027-01-21/21%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/lana-del-rave-0127/2027-01-21
+ /21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7748037c-e7c0-519e-8a7c-3255bbe5d04d@faglife.invalid
+DTSTART:20270121T210000Z
+SUMMARY:SÄULE · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Säule · OTON Live\, Medlock\, olesia\nhttps://www.berg
+ hain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:51610bc3-4c0a-5892-8007-ae99378876f3@faglife.invalid
+DTSTART:20270121T210000Z
+SUMMARY:Next Up! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-next-up-dj-tba/2027-01-21/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-next-up-dj-tba/2027-0
+ 1-21/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:15795164-9ca6-5575-9878-1f6235862298@faglife.invalid
@@ -2239,57 +4509,1055 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:99352132-4489-57db-a897-ea6d5717d613@faglife.invalid
+DTSTART:20270122T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-22/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-22/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5baba18f-4cc8-53ff-8225-a66b38923ef3@faglife.invalid
+DTSTART:20270122T180000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-22/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-22/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d7146b09-b87e-599b-ab3d-5677c541ec7b@faglife.invalid
+DTSTART:20270122T180000Z
+SUMMARY:Silver Omen - A Night And A Day · Lark
+LOCATION:Lark\, Holzmarktstraße 15–18\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJ James\nhttps://www.siegessaeule.de/termine/clubs/silv
+ er-omen-a-night-and-a-day/2027-01-22/19%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/silver-omen-a-night-and-a-day
+ /2027-01-22/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:586aa9b9-78ef-501a-869b-48af1ba082d7@faglife.invalid
+DTSTART:20270122T183000Z
+SUMMARY:La Cage Aux Holes · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-la-cage-aux
+ -holes-1025/2027-01-22/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-la-cage-aux-holes-1025/2
+ 027-01-22/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:74ef9575-4a73-51fb-9dcb-02898f23ed7f@faglife.invalid
+DTSTART:20270122T190000Z
+SUMMARY:Midnight Sam – A Zara Larsson Tribute · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by reigning Mx. Kotti Sam Day\nhttps://www.siegess
+ aeule.de/termine/bars/chez-pansy-midnight-sam-a-zara-larsson-tribute-0127/
+ 2027-01-22/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-midnight-sam-a-zara
+ -larsson-tribute-0127/2027-01-22/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:797958e5-775e-5690-8241-70b1733eec75@faglife.invalid
+DTSTART:20270122T190000Z
+SUMMARY:DJ Night · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/ilosbar-dj-night-
+ 27/2027-01-22/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dj-night-27/2027-01-22
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1e90c479-4e3a-55f8-ad7b-3483ac731ef5@faglife.invalid
+DTSTART:20270122T190000Z
+SUMMARY:Gegen Pandemonium – 16Yrs · KitKatClub
+LOCATION:KitKatClub\, Köpenicker Str. 76\, 10179 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Keine Straßenkleidung · Boudica London & Skin Madrid\n
+ https://www.siegessaeule.de/termine/clubs/gegen-0127/2027-01-22/20%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/gegen-0127/2027-01-22/20%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:205ba20c-67ff-5a98-ab83-2b4a7d1a357e@faglife.invalid
+DTSTART:20270122T190000Z
+SUMMARY:Fight-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no metal in your skin\, with workshop\
+ nhttps://www.siegessaeule.de/termine/sex/fight-club-24-easter/2027-01-22/2
+ 0%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fight-club-24-easter/2027-01-22
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef06683-3e26-5cf7-85d4-16c042761dae@faglife.invalid
+DTSTART:20270122T190000Z
+SUMMARY:Friday Fist · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fri
+ day-fist/2027-01-22/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/friday-fist/2027-01-22/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:430a1db3-4ea8-5449-9501-1b8b1ca54810@faglife.invalid
+DTSTART:20270122T200000Z
+SUMMARY:Ein Schiff wird kommen · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ derMicha\nhttps://www.siegessaeule.de/termine/bars/haf
+ en-ein-schiff-wird-kommen-25/2027-01-22/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/hafen-ein-schiff-wird-kommen-2
+ 5/2027-01-22/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2697a60b-8441-5d68-9a65-3328512210e2@faglife.invalid
+DTSTART:20270122T200000Z
+SUMMARY:SM-Nacht · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetisch welcome\nhttps://www.sieg
+ essaeule.de/termine/sex/sm-nacht-25/2027-01-22/21%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sm-nacht-25/2027-01-22/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:989435d6-c22d-5cdf-a553-04e4f8500a41@faglife.invalid
+DTSTART:20270122T203000Z
+SUMMARY:CTM 2027: Initialising · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · A.N.I. Live\, Kasimyn Live\, Nziria Live\, S
+ am Slater Live\, Debit B2B Kontranatura\, Evil Grimace Säule Javier Areal
+  Vélez Live\, Lord Spikeheart Live\, Lucy Railton Live\, Mark Fell Live\,
+  Kavari\, Masaru Hatanaka Panorama Bar Blck Mamba\, DJ P2N\, Hero Created\
+ , NegoO\, Pierre Kwenders\, San Farafina\, Vidou H\nhttps://www.berghain.b
+ erlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:1f50f5cb-f421-5247-a99c-44cbe487cb95@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270122T210000Z
 SUMMARY:All Fetish Friday · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Dresscode · fetish\, no naked! | Einlass 
+ 22:00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:cf45992a-3863-57a3-b712-80d85a83cf5f@faglife.invalid
+DTSTART:20270122T210000Z
+SUMMARY:Flemish.Fetish · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:47ee96f8-07cf-53f9-948b-c05222e73386@faglife.invalid
+DTSTART:20270122T210000Z
+SUMMARY:Clash Berlin · Club AMT
+LOCATION:Club AMT\, Dircksenstraße 114\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Fetisch · Techno & House\nhttps://www.gay-party.de/berl
+ in/2027-01-22-clash-berlin.html
+URL:https://www.gay-party.de/berlin/2027-01-22-clash-berlin.html
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3dacf3d1-ed19-5ad6-a796-1f6c5cca77bf@faglife.invalid
+DTSTART:20270122T210000Z
+SUMMARY:Thank God it's Friday · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ The Gent\nhttps://www.siegessaeule.de/termine/bars/gf1
+ 14-thank-god-its-friday-the-gent/2027-01-22/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-thank-god-its-friday-the
+ -gent/2027-01-22/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ef81a44f-ef4d-553b-b950-f1e5d9235fa5@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270122T220000Z
 SUMMARY:Tipsy Disco x Kater Blau · Kater Blau
 LOCATION:Kater Blau\, Holzmarktstraße 25\, 10243 Berlin
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-22-tipsy-disco-x-
- kater-blau.html
-URL:https://www.gay-party.de/berlin/2027-01-22-tipsy-disco-x-kater-blau.htm
- l
+DESCRIPTION:Club | DJs Snax\, Orik\, handbag u. a.\nhttps://www.siegessaeul
+ e.de/termine/clubs/kater-tipsy-disco-0127/2027-01-22/23%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/kater-tipsy-disco-0127/2027-0
+ 1-22/23%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+DTEND:20270123T060000Z
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:9269c09c-119b-5f3c-bc66-ab664ab8866b@faglife.invalid
+DTSTART:20270122T220000Z
+SUMMARY:First Floor · Paloma Bar
+LOCATION:Paloma Bar\, Skalitzer Str. 135\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs Paulita\, Tall Nico\, Liminal People u. a.\nhttps://
+ www.siegessaeule.de/termine/clubs/paloma-first-floor-0127/2027-01-22/23%3A
+ 00/
+URL:https://www.siegessaeule.de/termine/clubs/paloma-first-floor-0127/2027-
+ 01-22/23%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a5006662-1117-5925-a852-c447c767f762@faglife.invalid
+DTSTART:20270123T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-23/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-23/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:692ac501-7564-5ee3-8826-2411072f75d2@faglife.invalid
+DTSTART:20270123T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-23/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-23/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:81f4efda-e3db-5aac-bf67-914a6df6c643@faglife.invalid
+DTSTART:20270123T170000Z
+SUMMARY:Bondage- & Kitzel-Workshop · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/bon
+ dage-und-kitzel-workshop/2027-01-23/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/bondage-und-kitzel-workshop/202
+ 7-01-23/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e41bc6c1-f2ad-56e4-ab4f-245a328036a9@faglife.invalid
+DTSTART:20270123T180000Z
+SUMMARY:Ballhaus König · Walzerlinksgestrickt - Ballhaus
+LOCATION:Walzerlinksgestrickt - Ballhaus\, Am Tempelhofer Berg 7d\, 10965 B
+ erlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Ingmar König\, Cha Cha\, Rumba\, Walzer & Co.\
+ nhttps://www.siegessaeule.de/termine/bars/walzer-linksgestrickt-ballhaus-k
+ onig-26/2027-01-23/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/walzer-linksgestrickt-ballhaus
+ -konig-26/2027-01-23/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6d05b80d-74bb-598c-a7e6-d4b07181f80b@faglife.invalid
+DTSTART:20270123T183000Z
+SUMMARY:Rihanna Special: Shine Bright Like a Drag Star · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalder Str. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Anesha\, DJ from 22:00\nhttps://www.siegessaeul
+ e.de/termine/bars/tipsy-rhianna-by-anesha/2027-01-23/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-rhianna-by-anesha/2027-0
+ 1-23/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dfcd5058-3288-5020-85d8-bef0dd20464f@faglife.invalid
+DTSTART:20270123T190000Z
+SUMMARY:Drag Dimension · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Yenny Stark\nhttps://www.siegessaeule.de/termin
+ e/bars/chez-pansy-drag-dimension-0127/2027-01-23/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-drag-dimension-0127
+ /2027-01-23/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b95ed5a7-ba27-5491-b59c-e1d321c0b47c@faglife.invalid
+DTSTART:20270123T190000Z
+SUMMARY:Ajpnia am Samstag · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-samstag/2027-01-23/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-samstag/2027-01-23/20
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c84c3cd0-7708-511f-86fe-d5a3b23838ac@faglife.invalid
+DTSTART:20270123T190000Z
+SUMMARY:Red-Session · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\nhttps://www.siegessaeule.de/termin
+ e/sex/40630-red-session/2027-01-23/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/40630-red-session/2027-01-23/20
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:03518833-1ab5-5031-a22f-6966c293e8c3@faglife.invalid
+DTSTART:20270123T190000Z
+SUMMARY:Gummi Paragraph · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/der
+ -gummiparagraph/2027-01-23/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/der-gummiparagraph/2027-01-23/2
+ 0%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0ce861fb-c7f5-5dc2-a2a0-e1b7be49793a@faglife.invalid
+DTSTART:20270123T200000Z
+SUMMARY:All You can Tickle · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/all
+ -you-can-tickle-23/2027-01-23/21%3A00/
+URL:https://www.siegessaeule.de/termine/sex/all-you-can-tickle-23/2027-01-2
+ 3/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:20ecdd82-e3c7-5f7b-b441-a12098291426@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270123T210000Z
 SUMMARY:Sewer System · Lab.oratory
 LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
 CATEGORIES:Fetisch & Cruising
-DESCRIPTION:Fetisch & Cruising\nhttps://in-gear.de/locations/berlin-lab-ora
- tory/
-URL:https://in-gear.de/locations/berlin-lab-oratory/
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:3b929885-dfd5-505f-a6df-dca627c7f97b@faglife.invalid
+DTSTART:20270123T210000Z
+SUMMARY:Barox · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:00b103cc-7a5d-5dbb-aed8-01568f9b82cc@faglife.invalid
+DTSTART:20270123T210000Z
+SUMMARY:In-House Delivery · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/gf114-in-house-de
+ livery-jaypetto/2027-01-23/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-in-house-delivery-jaypet
+ to/2027-01-23/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e812eada-8522-575b-a5b1-adeed76a57f0@faglife.invalid
+DTSTART:20270123T210000Z
+SUMMARY:Velvet Club · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Maloin\, for lesbians and friends\nhttps://www.siegess
+ aeule.de/termine/bars/ilosbar-velvet-club-25/2027-01-23/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-velvet-club-25/2027-01
+ -23/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd3d58d-86ed-52ce-b5cb-d5555caa2638@faglife.invalid
+DTSTART:20270123T225900Z
+SUMMARY:Klubnacht · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Clarisa Kimskii\, Delta Funktionen\, Joline 
+ Scheffler\, Konduku\, Laia\, Metapattern\, Sonhan Panorama Bar Âme DJ\, C
+ hez de Milo\, Luzie\, Nathalie Seres\, nd_baumecker\, Subb-an\, Wallace\nh
+ ttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:59e1dc67-d4dc-5320-874e-d6952de72db1@faglife.invalid
+DTSTART:20270124T110000Z
+SUMMARY:Sunday Sex · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sun
+ day-sex/2027-01-24/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sunday-sex/2027-01-24/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:91462e88-6347-5b51-9189-e15b0d58ab98@faglife.invalid
+DTSTART:20270124T140000Z
+SUMMARY:Spank-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/spa
+ nk-club/2027-01-24/15%3A00/
+URL:https://www.siegessaeule.de/termine/sex/spank-club/2027-01-24/15%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:50a0fd22-bfb1-570d-b6d7-11c5e34f0d02@faglife.invalid
+DTSTART:20270124T140000Z
+SUMMARY:Kaffee\, Sex & Kuchen · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: no\, Fetish welcome\nhttps://www.siege
+ ssaeule.de/termine/sex/kaffee-sex-und-kuchen-25/2027-01-24/15%3A00/
+URL:https://www.siegessaeule.de/termine/sex/kaffee-sex-und-kuchen-25/2027-0
+ 1-24/15%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:522d289d-c44b-56c1-be7a-11e0bfb0520b@faglife.invalid
+DTSTART:20270124T150000Z
+SUMMARY:Yellow Facts · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 16:00–18:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d01bb66a-398f-5772-83c9-57c1e372a950@faglife.invalid
+DTSTART:20270124T170000Z
+SUMMARY:Happy Sunday · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/happy-
+ sunday-boyberry-25/2027-01-24/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/happy-sunday-boyberry-25/2027-
+ 01-24/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:63ed4ecc-f454-553c-8aa5-b00278d78ee2@faglife.invalid
+DTSTART:20270124T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-24/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-24/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:90a3df82-cc2b-53d5-b90e-81701f3abc2f@faglife.invalid
+DTSTART:20270124T180000Z
+SUMMARY:Schlagfertig · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sch
+ lagfertig/2027-01-24/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/schlagfertig/2027-01-24/19%3A00
+ /
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a8504fad-e98e-53fa-bd08-205ac52f546b@faglife.invalid
+DTSTART:20270124T190000Z
+SUMMARY:„Bring us back to the 80's“ – 1€ Pilsner Party · Tipsy Bea
+ r
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Snax and drink special while supplies last\, Golden Gi
+ rls drag attire encouraged\nhttps://www.siegessaeule.de/termine/bars/bring
+ -us-back-to-the-80s-1-pilsner-party/2027-01-24/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/bring-us-back-to-the-80s-1-pil
+ sner-party/2027-01-24/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4332f85d-91ab-54bf-b7ca-86f19d192f11@faglife.invalid
+DTSTART:20270124T190000Z
+SUMMARY:Sunny Night · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://hafen-berlin.de/
+URL:https://hafen-berlin.de/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7d5342e6-ed9e-5ae5-b649-d05cd61105ea@faglife.invalid
+DTSTART:20270125T110000Z
+SUMMARY:Fuckin' Monday · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fuc
+ kin-monday/2027-01-25/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fuckin-monday/2027-01-25/12%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dc262af4-2966-561c-970c-a210f9af6a09@faglife.invalid
+DTSTART:20270125T170000Z
+SUMMARY:Boxhopping Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/monster-ronsons-b
+ oxhopping-karaoke-25/2027-01-25/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-boxhopping-kar
+ aoke-25/2027-01-25/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:12a9c073-fb97-5750-90a3-12e4ecf0ac47@faglife.invalid
+DTSTART:20270125T170000Z
+SUMMARY:Roller Disco · SO36
+LOCATION:SO36\, Oranienstraße 190\, 10999 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club\nhttps://www.siegessaeule.de/termine/clubs/so36-roller-ska
+ te-disko-25/2027-01-25/18%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/so36-roller-skate-disko-25/20
+ 27-01-25/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f64816ae-d3ef-51f7-9a92-2a39e0b71bdc@faglife.invalid
+DTSTART:20270125T180000Z
+SUMMARY:Donate To The Dolls! A Trans+Inter Fundraiser · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-donate-to-t
+ he-dolls-0127/2027-01-25/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-donate-to-the-dolls-0127
+ /2027-01-25/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:513a14ce-2640-56fd-a9ba-cb5c6461ceec@faglife.invalid
+DTSTART:20270125T180000Z
+SUMMARY:Soli Bingo · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/silver-future-sol
+ i-bingo-0626/2027-01-25/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/silver-future-soli-bingo-0626/
+ 2027-01-25/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1d8af2a9-bbed-5c3c-95f3-2975eed8ef5a@faglife.invalid
+DTSTART:20270125T180000Z
+SUMMARY:Naked Monday · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/naked-monday/2027
+ -01-25/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/naked-monday/2027-01-25/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b0a60dad-62e5-56b7-9fb3-b6905173537e@faglife.invalid
+DTSTART:20270126T110000Z
+SUMMARY:Cum & Fuck · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/cum
+ -fuck/2027-01-26/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/cum-fuck/2027-01-26/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bcededeb-9275-53b3-acd8-551c79c117d9@faglife.invalid
+DTSTART:20270126T160000Z
+SUMMARY:Speed Dating by Party Dyke · Silverfuture
+LOCATION:Silverfuture\, Weserstr. 206\, 12047 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | FLINTA*\nhttps://www.siegessaeule.de/termine/bars/silverf
+ uture-party-dykes-flinta-speed-dating-night/2027-01-26/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/silverfuture-party-dykes-flint
+ a-speed-dating-night/2027-01-26/17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5644508a-aa8b-51f9-ac1a-00f3a4c0a48a@faglife.invalid
+DTSTART:20270126T160000Z
+SUMMARY:Tipsy Gay Tuesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Bingo ab 19:30 Uhr · anschließend DJ-Set\nhttps://www.s
+ iegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-26/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-gay-bingo-25/2027-01-26/
+ 17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ce07c6d3-9521-549d-a1a8-238bd89d6da8@faglife.invalid
+DTSTART:20270126T170000Z
+SUMMARY:Youngsters Tag U30 · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/youngs
+ ters-boyberry-25/2027-01-26/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/youngsters-boyberry-25/2027-01
+ -26/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:87d7b3a3-b81b-59f5-88d1-9995dbfca286@faglife.invalid
+DTSTART:20270126T180000Z
+SUMMARY:Trans & Friends · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/tra
+ ns-and-friends/2027-01-26/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/trans-and-friends/2027-01-26/19
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4d98b79f-80a6-5e10-bb85-9544555bb50b@faglife.invalid
+DTSTART:20270126T200000Z
+SUMMARY:CTM 2027: Devouring · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Alf Jackson Live\, Curse All Kings Live\, M
+ ütterlein Live\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:051da683-e458-542d-a013-562e732c5148@faglife.invalid
+DTSTART:20270126T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-26/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-26/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:300e8c3d-4212-5349-86d2-e3978a3ba51c@faglife.invalid
+DTSTART:20270127T110000Z
+SUMMARY:Kinotag · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/kinotag/2027-01-27/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/kinotag/2027-01-27/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ca309205-474a-54ad-bfc6-72ce2a594cbd@faglife.invalid
+DTSTART:20270127T150000Z
+SUMMARY:After Work · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/aft
+ er-work-boese-buben-26/2027-01-27/16%3A00/
+URL:https://www.siegessaeule.de/termine/sex/after-work-boese-buben-26/2027-
+ 01-27/16%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:92cb0b4f-f079-5317-b92d-052838206297@faglife.invalid
+DTSTART:20270127T160000Z
+SUMMARY:Tipsy Lesbian Wednesdays · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ from 22:00\nhttps://www.siegessaeule.de/termine/bars/t
+ ipsy-lesbian-wednesdays-25/2027-01-27/17%3A00/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-lesbian-wednesdays-25/20
+ 27-01-27/17%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3610908d-072b-5ecb-a3b3-24c5cbe4643c@faglife.invalid
+DTSTART:20270127T180000Z
+SUMMARY:Pansy's Playhouse · Chez Pansy
+LOCATION:Chez Pansy\, Fasanenstraße 14\, 10623 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/chez-pansy-pansys
+ -playhouse-corazon/2027-01-27/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/chez-pansy-pansys-playhouse-co
+ razon/2027-01-27/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:df8e49ab-ec08-52e9-8aa2-8e5fde9304e7@faglife.invalid
+DTSTART:20270127T180000Z
+SUMMARY:Ajpnia am Mittwoch · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-mittwoch/2027-01-27/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-mittwoch/2027-01-27/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4bd5c1f8-2e31-5b70-8f32-d83b3689326f@faglife.invalid
+DTSTART:20270127T190000Z
+SUMMARY:Mett Gala · Kleine Freiheit
+LOCATION:Kleine Freiheit\, Nansenstraße 31\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Hosted by Drag Queen Amby Valente\nhttps://www.siegessaeu
+ le.de/termine/bars/mett-gala-1126/2027-01-27/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/mett-gala-1126/2027-01-27/20%3
+ A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:b3f99095-f12d-591f-8b85-2ca03fd6889b@faglife.invalid
-DTSTAMP:20261226T054806Z
+DTSTAMP:20261227T170219Z
 DTSTART:20270127T200000Z
 SUMMARY:Poppers · Monster Ronson’s
-LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Straße 34\, 10243 B
- erlin
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
 CATEGORIES:Club
-DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-27-poppers.html
-URL:https://www.gay-party.de/berlin/2027-01-27-poppers.html
+DESCRIPTION:Club | Hosted by Bleach\nhttps://www.siegessaeule.de/termine/cl
+ ubs/monster-ronsons-poppers-27/2027-01-27/21%3A00/
+URL:https://www.siegessaeule.de/termine/clubs/monster-ronsons-poppers-27/20
+ 27-01-27/21%3A00/
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:9216b63a-1200-50da-8840-77068bc876a3@faglife.invalid
+DTSTART:20270127T200000Z
+SUMMARY:CTM 2027: Otherworlding · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Kuntari & Rully Shabara Live\, Microplastics
+  Live\, Yuko Araki Live\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:04f9f397-8b34-59e9-8752-ae2ebca6942a@faglife.invalid
+DTSTART:20270127T210000Z
+SUMMARY:Noche Latina · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-noche-latina-dj-tba/2027-01-27/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-noche-latina-dj-tba/2
+ 027-01-27/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0d91fb30-4b6f-55d6-993e-846629f360ca@faglife.invalid
+DTSTART:20270128T110000Z
+SUMMARY:Knock up @XXL · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/kno
+ ck-upxxl/2027-01-28/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/knock-upxxl/2027-01-28/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec68ff4-ca8e-5807-b797-4b9e370e9f05@faglife.invalid
+DTSTART:20270128T180000Z
+SUMMARY:FLINTA Bingo · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Maximalismus | FLINTA*\nhttps://www.siegessaeul
+ e.de/termine/bars/ilosbar-flinta-bingo-26/2027-01-28/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-flinta-bingo-26/2027-0
+ 1-28/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dac6090b-353c-56d3-8d71-eb5267e04e3e@faglife.invalid
+DTSTART:20270128T180000Z
+SUMMARY:F*ck-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Less is more\nhttps://www.siegessaeule
+ .de/termine/sex/fck-club/2027-01-28/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fck-club/2027-01-28/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:62be74bd-82c6-542b-a1d3-129b56097737@faglife.invalid
+DTSTART:20270128T180000Z
+SUMMARY:Dunkler Donnerstag · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/dun
+ kler-donnerstag/2027-01-28/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/dunkler-donnerstag/2027-01-28/1
+ 9%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6a8fdf16-691a-5d67-93ed-71efe40a2899@faglife.invalid
+DTSTART:20270128T180000Z
+SUMMARY:XXL-Dresscode · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/xxl
+ -dresscode/2027-01-28/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/xxl-dresscode/2027-01-28/19%3A0
+ 0/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9a4dfe5b-4a7e-5445-98be-e6dd15ae5090@faglife.invalid
+DTSTART:20270128T183000Z
+SUMMARY:Diva Karaoke · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Lady Dina\nhttps://www.siegessaeule.de/termine/
+ bars/tipsy-bear-diva-karaoke-25/2027-01-28/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-bear-diva-karaoke-25/202
+ 7-01-28/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:efcbc550-3dd4-5e65-86c8-257714933c86@faglife.invalid
+DTSTART:20270128T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:35d2d49e-ebad-5ecc-9238-4f66502bd751@faglife.invalid
+DTSTART:20270128T200000Z
+SUMMARY:CTM 2027: Surging · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Everything is Psychedelic Live\, Saint Just 
+ Live\, Tshegue Live\, Born in Flamez\, Ellen Allien b2b GiGi FM Panorama B
+ ar hey bony Live\, Bianca Oblivion\, Farsight\, Psycho Calypso\, Ukai Ndam
+ e Säule 96Back Live\, Javier Areal Vélez Live\, Myen Live\, Pette Live\,
+  aya B2B Secretary (Jennifer Walton)\nhttps://www.berghain.berlin/de/progr
+ am/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:53cbe9f8-8027-5728-9911-74a977df5ff6@faglife.invalid
+DTSTART:20270128T200000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-28/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-28/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b1b614-4afe-5555-abff-827a7c366b63@faglife.invalid
+DTSTART:20270128T210000Z
+SUMMARY:Next Up! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-next-up-dj-tba/2027-01-28/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-next-up-dj-tba/2027-0
+ 1-28/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:52d6c1f7-12e5-5748-9aa2-110cbe69429b@faglife.invalid
@@ -2303,6 +5571,78 @@ DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-28-chantals-house
 URL:https://www.gay-party.de/berlin/2027-01-28-chantals-house-of-shame.html
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a834b1c1-71e6-55b7-8e52-645a92e3969a@faglife.invalid
+DTSTART:20270129T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-29/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-29/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:21ff643f-d9d2-5c8c-82ec-713a59d6b07a@faglife.invalid
+DTSTART:20270129T170000Z
+SUMMARY:Permanent Bondage Wochenende · Quälgeist
+LOCATION:Quälgeist Berlin e.V.\, Lankwitzer Straße 42/43\, Bezirk Tempelh
+ of-Schöneberg 12107 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/per
+ manent-bondage/2027-01-29/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/permanent-bondage/2027-01-29/18
+ %3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:418fd4ed-2346-5282-b6d2-a8640967bb0c@faglife.invalid
+DTSTART:20270129T180000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-29/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-29/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4392ef51-b6bb-54b7-b5d8-7883e47712d4@faglife.invalid
+DTSTART:20270129T180000Z
+SUMMARY:HapBI Fisting Berlin · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/hap
+ bi-fisting-berlin/2027-01-29/19%3A00/
+URL:https://www.siegessaeule.de/termine/sex/hapbi-fisting-berlin/2027-01-29
+ /19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ff09d166-3819-5809-9eac-429716c8a74c@faglife.invalid
+DTSTART:20270129T183000Z
+SUMMARY:Fairytales of the Brother's Grindr · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-fairytales-
+ of-the-brothers-grindr-0127/2027-01-29/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-fairytales-of-the-brothe
+ rs-grindr-0127/2027-01-29/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5cf6fd47-2e3d-57c1-8913-071dbd42ad3f@faglife.invalid
@@ -2319,6 +5659,218 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:775fce84-5295-56a6-9de4-2fbe884b6f8d@faglife.invalid
+DTSTART:20270129T190000Z
+SUMMARY:DJ Night · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/ilosbar-dj-night-
+ 27/2027-01-29/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dj-night-27/2027-01-29
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d86c38e8-972f-57f7-b925-16e4dd6628d3@faglife.invalid
+DTSTART:20270129T190000Z
+SUMMARY:Sneakfreaxx@Sport-Club · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | DC: Sportswear & Sneakers\, no FF\nhttps:/
+ /www.siegessaeule.de/termine/sex/buben-sportclub-sneakfreaxx/2027-01-29/20
+ %3A00/
+URL:https://www.siegessaeule.de/termine/sex/buben-sportclub-sneakfreaxx/202
+ 7-01-29/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4c815e1c-97cc-50b5-97e5-f45e4c9e4cd8@faglife.invalid
+DTSTART:20270129T200000Z
+SUMMARY:Die Direktorenparty · Hafen
+LOCATION:Hafen\, Motzstraße 19\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/hafen-die-direkto
+ renparty-27/2027-01-29/21%3A00/
+URL:https://www.siegessaeule.de/termine/bars/hafen-die-direktorenparty-27/2
+ 027-01-29/21%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1727bf99-4e7c-5768-b13c-85c36b4f9973@faglife.invalid
+DTSTART:20270129T203000Z
+SUMMARY:CTM 2027: Spatial Radiants · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Cinna Peyghamy Live\, Kaitlyn Aurelia Smith 
+ Live\, Nadia Struiwigh Live\, Djrum\, Jan Loup\, State OFFF Panorama Bar D
+ J Strawberry Live\, Gloorp Live\, Sherelle\, Soyklō\, T.NO\, Thys B2B Opi
+ um Hum Säule Betty Apple Live\, Javier Areal Vélez Live\, Max Dahlhaus L
+ ive\, BB ICE FUN\, Sonja Calico\nhttps://www.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4a480695-56bd-5e6d-926c-b1f91d3a51e2@faglife.invalid
+DTSTART:20270129T210000Z
+SUMMARY:Friday Fuck 2-4-1 · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d99d8093-532d-5fe6-9bac-c989a52bf17d@faglife.invalid
+DTSTART:20270129T210000Z
+SUMMARY:Krohm · Möbel Olfe
+LOCATION:Möbel Olfe\, Reichenberger Straße 177\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.moebel-olfe.de/programm.php
+URL:https://www.moebel-olfe.de/programm.php
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7b3fe877-22a9-5490-87e3-868e44dd4e52@faglife.invalid
+DTSTART:20270129T210000Z
+SUMMARY:ClassssiXxX · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Daddy Disco\nhttps://www.siegessaeule.de/termine/bars/
+ gf114-queer-classics-daddy-disco/2027-01-29/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-queer-classics-daddy-dis
+ co/2027-01-29/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a9a178c5-cc0f-5474-ac70-985b52b4d948@faglife.invalid
+DTSTART:20270130T163000Z
+SUMMARY:FickstutenMarkt · Dragon Room im KitKat-Club
+LOCATION:Dragon Room im KitKat-Club\, Köpenicker Str. 76\, 10179 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fic
+ kstutenmarkt-25/2027-01-30/17%3A30/
+URL:https://www.siegessaeule.de/termine/sex/fickstutenmarkt-25/2027-01-30/1
+ 7%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ed68f279-ef91-503d-ab34-8eddad3b7b07@faglife.invalid
+DTSTART:20270130T170000Z
+SUMMARY:Play! · Boyberry
+LOCATION:Boyberry\, Motzstraße\, Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | Men only\nhttps://www.siegessaeule.de/termine/bars/boyber
+ ry-weekend-dj-tba/2027-01-30/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/boyberry-weekend-dj-tba/2027-0
+ 1-30/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7e700704-27e0-5235-8eb8-671ff548f02e@faglife.invalid
+DTSTART:20270130T170000Z
+SUMMARY:OnStage Karaoke · Monster Ronson’s
+LOCATION:Monster Ronson's Ichiban Karaoke\, Warschauer Str. 34\, 10243 Berl
+ in
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by various KJ\nhttps://www.siegessaeule.de/termine
+ /bars/monster-ronsons-onstage-karaoke-25/2027-01-30/18%3A00/
+URL:https://www.siegessaeule.de/termine/bars/monster-ronsons-onstage-karaok
+ e-25/2027-01-30/18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ea9ff7d0-2b09-519d-947c-92159c943bb5@faglife.invalid
+DTSTART:20270130T180000Z
+SUMMARY:Dancestrong · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ Amy Strong\nhttps://www.siegessaeule.de/termine/bars/i
+ losbar-dancestrong-26/2027-01-30/19%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dancestrong-26/2027-01
+ -30/19%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d2eedd45-b0de-5acd-9c90-08a7f4848e82@faglife.invalid
+DTSTART:20270130T183000Z
+SUMMARY:House of Drag: A Slay of Ice & Fire · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | hosted by Yenny Stark\, DJ from 22:00\nhttps://www.sieges
+ saeule.de/termine/bars/house-of-drag-by-yenny-stark-ice-and-fire/2027-01-3
+ 0/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/house-of-drag-by-yenny-stark-i
+ ce-and-fire/2027-01-30/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:703b3914-853e-51c9-b24d-c350d77c0056@faglife.invalid
+DTSTART:20270130T190000Z
+SUMMARY:Fistwerk Berlin · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/fis
+ twerk-berlin/2027-01-30/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/fistwerk-berlin/2027-01-30/20%3
+ A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a16585ac-e3a4-5fd0-8994-136802179a4f@faglife.invalid
+DTSTART:20270130T190000Z
+SUMMARY:Ajpnia am Samstag – positHIV · Ajpnia
+LOCATION:Ajpnia\, Wartburgstr. 18\, 10823 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Men only\nhttps://www.siegessaeule.de/term
+ ine/sex/ajpnia-am-samstag-24/2027-01-30/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/ajpnia-am-samstag-24/2027-01-30
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:435e8599-7b9b-5fab-a863-8a348a156239@faglife.invalid
+DTSTART:20270130T190000Z
+SUMMARY:Club of Bitches · Böse Buben
+LOCATION:Böse Buben e.V.\, Sachsendamm 76\, 10829 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/clu
+ b-of-bitches/2027-01-30/20%3A00/
+URL:https://www.siegessaeule.de/termine/sex/club-of-bitches/2027-01-30/20%3
+ A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:ded700cd-0904-51a6-8323-1b433aa74b5b@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270130T210000Z
@@ -2329,6 +5881,33 @@ DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-01-30-gayhane.html
 URL:https://www.gay-party.de/berlin/2027-01-30-gayhane.html
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22f81792-189e-5569-be9e-5f2ea627d6ee@faglife.invalid
+DTSTART:20270130T210000Z
+SUMMARY:Flinta Party 'Slit' · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | FLINTA persons only\, no cis-men | Einlass
+  22:00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:69d4b71a-f879-5e28-b1a6-3314cd52c351@faglife.invalid
+DTSTART:20270130T210000Z
+SUMMARY:Mirrorballs · Grosse Freiheit 114
+LOCATION:Grosse Freiheit 114\, Boxhagener Straße 114\, 10245 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar | DJ LCavaliero\nhttps://www.siegessaeule.de/termine/bars/g
+ f114-mirror-ball-26/2027-01-30/22%3A00/
+URL:https://www.siegessaeule.de/termine/bars/gf114-mirror-ball-26/2027-01-3
+ 0/22%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ea93c85b-383c-5e58-94bc-e13c3686e851@faglife.invalid
@@ -2344,6 +5923,158 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7cd89f9f-f4d2-5205-b93a-0e8eae13c30a@faglife.invalid
+DTSTART:20270130T220000Z
+SUMMARY:Dualism · about blank
+LOCATION:about blank\, Markgrafendamm 24c\, 10245 Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | DJs: Kling&Klang\, Pamela Rave\, Forelle u. a.\nhttps://
+ www.siegessaeule.de/termine/clubs/about-blank-dualism-0127/2027-01-30/23%3
+ A00/
+URL:https://www.siegessaeule.de/termine/clubs/about-blank-dualism-0127/2027
+ -01-30/23%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:341698a6-311c-5893-882a-c217ac161f0a@faglife.invalid
+DTSTART:20270130T225900Z
+SUMMARY:Klubnacht · Berghain
+LOCATION:Berghain\, Am Wriezener Bahnhof\, Berlin
+CATEGORIES:Club
+DESCRIPTION:Club | Berghain · Alex Levin\, Andy Martin\, Beatrice\, Claudi
+ o PRC\, Quelza\, Tauceti\, YANT Panorama Bar André Galluzzi\, Danielle\, 
+ Fabian Garrido\, Lola Haro\, Marcel Dettmann\, Victor\, Xiaolin\nhttps://w
+ ww.berghain.berlin/de/program/
+URL:https://www.berghain.berlin/de/program/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bdfc6341-7a27-5927-952d-82492b7df525@faglife.invalid
+DTSTART:20270131T110000Z
+SUMMARY:Sunday Sex · XXL Berlin
+LOCATION:XXL–Berlin Pornokino & Sexshop\, Bornholmer Str. 7\, 10439 Berli
+ n
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising\nhttps://www.siegessaeule.de/termine/sex/sun
+ day-sex/2027-01-31/12%3A00/
+URL:https://www.siegessaeule.de/termine/sex/sunday-sex/2027-01-31/12%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ef3e0666-654b-59eb-8624-50c03ff685ff@faglife.invalid
+DTSTART:20270131T150000Z
+SUMMARY:Office Slut Meets Work'N Dicks · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · formal or workwear | Einlass 
+ 16:00–18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ac419ebd-d379-58ee-ade5-7b13f365a7f3@faglife.invalid
+DTSTART:20270131T170000Z
+SUMMARY:The Bear Playground · Club Culture Houze
+LOCATION:Club Culture Houze\, Görlitzer Str. 71\, 10997 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Hosted by BearHood Berlin\nhttps://www.sie
+ gessaeule.de/termine/sex/the-bear-playground/2027-01-31/18%3A00/
+URL:https://www.siegessaeule.de/termine/sex/the-bear-playground/2027-01-31/
+ 18%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:96ca5118-4b80-55ea-bba9-4539c9ed0042@faglife.invalid
+DTSTART:20270131T183000Z
+SUMMARY:The Honkey Tonk DanceHall Debut · Tipsy Bear
+LOCATION:Tipsy Bear\, Eberswalderstr. 21\, 10437 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/tipsy-the-honkey-
+ tonk-dancehall-debut-0127/2027-01-31/19%3A30/
+URL:https://www.siegessaeule.de/termine/bars/tipsy-the-honkey-tonk-dancehal
+ l-debut-0127/2027-01-31/19%3A30/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:052abd4f-4ef7-5fb5-bc50-81cdf0db1851@faglife.invalid
+DTSTART:20270204T190000Z
+SUMMARY:Quizshow mit Dragqueen Candy · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/drag-and-brag-152
+ 426/2027-02-04/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/drag-and-brag-152426/2027-02-0
+ 4/20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:96a7b7d9-ccf4-5ef0-85d7-097a1d0754dd@faglife.invalid
+DTSTART:20270204T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:907f3f8b-c873-5868-8ae2-29acc85c9b6b@faglife.invalid
+DTSTART:20270205T190000Z
+SUMMARY:DJ Night · ILOsBAR
+LOCATION:ILOsBAR\, Motzstraße 30\, 10777 Berlin
+CATEGORIES:Bar
+DESCRIPTION:Bar\nhttps://www.siegessaeule.de/termine/bars/ilosbar-dj-night-
+ 27/2027-02-05/20%3A00/
+URL:https://www.siegessaeule.de/termine/bars/ilosbar-dj-night-27/2027-02-05
+ /20%3A00/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8c3e3fb3-e6ed-5991-88dc-1534fe63834e@faglife.invalid
+DTSTART:20270205T200000Z
+SUMMARY:Lab.dance · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 21:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b22ccd09-70bd-5923-82a3-93973e282f08@faglife.invalid
+DTSTART:20270206T210000Z
+SUMMARY:Yellow Facts · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:8d951adb-9ec8-5e07-8461-5ab7a48b5a0c@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270206T225900Z
@@ -2354,6 +6085,188 @@ DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-02-06-feucht.html
 URL:https://www.gay-party.de/berlin/2027-02-06-feucht.html
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a235746-2ff3-5754-92b7-e04f0b7c7205@faglife.invalid
+DTSTART:20270207T150000Z
+SUMMARY:Naked Sunday · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 16:00–18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1de0f2a7-b112-53fd-b0b5-270ce70c5a4b@faglife.invalid
+DTSTART:20270211T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a348509c-cdc6-5985-bf20-4748613010ef@faglife.invalid
+DTSTART:20270212T210000Z
+SUMMARY:Friday Fuck · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bea45ae8-7dc6-5043-b4ce-2ee3f4838e7a@faglife.invalid
+DTSTART:20270213T210000Z
+SUMMARY:Fausthouse · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2e46368c-c197-5d14-9580-ee66366b1bbf@faglife.invalid
+DTSTART:20270214T150000Z
+SUMMARY:Sportswear · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · sportswear | Einlass 16:00–
+ 18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3d6ebeff-e546-510c-849c-b9b068076b4a@faglife.invalid
+DTSTART:20270218T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:21cbcae1-fc6d-5d10-9f58-f23f5aa1e66b@faglife.invalid
+DTSTART:20270219T210000Z
+SUMMARY:Daddy Meets Twink · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:160c2674-a7eb-5e75-a760-261fdefbac87@faglife.invalid
+DTSTART:20270220T210000Z
+SUMMARY:Gummi · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · rubber | Einlass 22:00–24:0
+ 0\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:94ed0087-802c-561a-835e-789199942f05@faglife.invalid
+DTSTART:20270221T150000Z
+SUMMARY:Mask · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · mask | Einlass 16:00–18:00\
+ nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9a71c758-0b29-589d-b036-bf4c0bd99b31@faglife.invalid
+DTSTART:20270225T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:18b037a1-196f-5953-a78c-51e3d4ec8796@faglife.invalid
+DTSTART:20270226T210000Z
+SUMMARY:Friday Fuck 2-4-1 · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a8f767fc-e145-5193-b871-90bc8a1d3995@faglife.invalid
+DTSTART:20270227T210000Z
+SUMMARY:Sneakersox · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · sneaker\, socks | Einlass 22:
+ 00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:79b0b7f1-b9ae-5de0-be6e-e348c39eceda@faglife.invalid
+DTSTART:20270228T150000Z
+SUMMARY:Yellow Facts · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 16:00–18:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a90b90a4-2946-5d7b-8f59-12af84bae0f8@faglife.invalid
+DTSTART:20270304T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:c54de2f4-9843-5943-b464-da20f5746ccc@faglife.invalid
@@ -2371,6 +6284,175 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:9e24bf87-d9cc-5987-b3d9-0e8665b9b9b6@faglife.invalid
+DTSTART:20270305T200000Z
+SUMMARY:Lab.dance · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 21:00–23:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b1a15b95-9a2b-5df8-9b19-1851a2fcf26a@faglife.invalid
+DTSTART:20270306T210000Z
+SUMMARY:Yellow Facts · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d7fdda-c984-5f3a-a706-666244255283@faglife.invalid
+DTSTART:20270307T210000Z
+SUMMARY:Naked Sunday · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 22:00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c25bba3c-9636-55c8-911c-9bcd2436cafd@faglife.invalid
+DTSTART:20270308T150000Z
+SUMMARY:Monday Fuck · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 16:00–18:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f99f73b4-1cbc-5e51-b21a-00f677186a12@faglife.invalid
+DTSTART:20270311T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8a035b25-8c0a-5656-b43e-9b68ae128748@faglife.invalid
+DTSTART:20270312T210000Z
+SUMMARY:Lab Birthday · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3cd3cd17-ff86-5e85-9eef-b79eeec472dc@faglife.invalid
+DTSTART:20270313T210000Z
+SUMMARY:Fausthouse · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4e5187-858b-5e74-83f7-7c61c351816d@faglife.invalid
+DTSTART:20270314T150000Z
+SUMMARY:Sportswear · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · sportswear | Einlass 16:00–
+ 18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ebfb5e7b-c61d-5665-ad33-bce6e272e41e@faglife.invalid
+DTSTART:20270318T200000Z
+SUMMARY:Naked Sex Party · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:74135e8f-5c32-504b-bce0-4cfa1c4fad81@faglife.invalid
+DTSTART:20270319T210000Z
+SUMMARY:Daddy Meets Twink · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a628e332-babc-55c8-8816-a1f35d45d664@faglife.invalid
+DTSTART:20270320T210000Z
+SUMMARY:Sewer System · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9f605503-7034-51a8-b023-1cf2eae97bc4@faglife.invalid
+DTSTART:20270321T150000Z
+SUMMARY:Mask · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · mask | Einlass 16:00–18:00\
+ nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fb1d2e1f-cd8e-556c-a22d-e4e700f8829e@faglife.invalid
+DTSTART:20270325T200000Z
+SUMMARY:Naked SNAX · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · nackt\, nur Schuhe | Einlass 
+ 21:00–23:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:6cd2b8f7-c3bc-5d1a-a195-beca202373bb@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270326T210000Z
@@ -2383,6 +6465,19 @@ URL:https://www.gay-party.de/berlin/2027-03-26-testosterone-fetish-special-
  zu-easter-berlin.html
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:407413ba-7e90-55b8-912d-a742f2835c2f@faglife.invalid
+DTSTART:20270326T210000Z
+SUMMARY:Fisthall · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:7c0bbed1-fb32-5830-91d3-b5c1061df046@faglife.invalid
@@ -2399,6 +6494,19 @@ CLASS:PUBLIC
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:de334ab5-563d-56f3-87e4-76674ed24955@faglife.invalid
+DTSTART:20270327T220000Z
+SUMMARY:SNAX Club · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · fetish gear only | Einlass ab
+  23 Uhr\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
 UID:4777182f-2bea-5738-90c3-51bae4f01977@faglife.invalid
 DTSTAMP:20261226T054806Z
 DTSTART:20270328T200000Z
@@ -2410,6 +6518,188 @@ DESCRIPTION:Club\nhttps://www.gay-party.de/berlin/2027-03-28-unshaved-easte
 URL:https://www.gay-party.de/berlin/2027-03-28-unshaved-easter-edition.html
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9227fa-c881-58ef-8dd3-28facbfb56db@faglife.invalid
+DTSTART:20270328T200000Z
+SUMMARY:Gummi · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · rubber | Einlass 22:00–24:0
+ 0\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1b70ba60-a986-521b-8444-fba574267162@faglife.invalid
+DTSTART:20270329T140000Z
+SUMMARY:Sportswear · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · sportswear | Einlass 16:00–
+ 18:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:49022dbc-16cb-5efa-97af-156afe0d69c9@faglife.invalid
+DTSTART:20270402T190000Z
+SUMMARY:Lab.dance · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 21:00–23:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:67c1a491-0b75-59cf-8f37-077d26519fdb@faglife.invalid
+DTSTART:20270423T200000Z
+SUMMARY:All Fetish Friday · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · fetish\, no naked! | Einlass 
+ 22:00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:669a8063-12a6-57f3-bfc1-d3018a1c34fb@faglife.invalid
+DTSTART:20270424T200000Z
+SUMMARY:Puppy Play · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · puppy or handler | Einlass 22
+ :00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:512d3ae6-2d57-5381-97fe-06df1053ef66@faglife.invalid
+DTSTART:20270501T200000Z
+SUMMARY:Gummi · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · rubber | Einlass 22:00–24:0
+ 0\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bc28b40a-8fcb-5dc7-b060-15d7be1ea225@faglife.invalid
+DTSTART:20270507T190000Z
+SUMMARY:Lab.dance · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 21:00–23:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:57915216-79b9-5305-ab49-607d8ea737ac@faglife.invalid
+DTSTART:20270515T200000Z
+SUMMARY:Fisthall · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 22:00–24:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d2cefd-acdd-599a-93cd-c806b2aab116@faglife.invalid
+DTSTART:20270516T200000Z
+SUMMARY:Mask · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · mask | Einlass 22:00–24:00\
+ nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0cde7693-6813-55d8-bd56-023b363286d3@faglife.invalid
+DTSTART:20270517T140000Z
+SUMMARY:Yellow Facts Beer Bust · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 16:00–18:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a41132cc-5af6-5fc9-a930-6cd712435245@faglife.invalid
+DTSTART:20270604T190000Z
+SUMMARY:Lab.dance · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 21:00–23:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e66f54fe-cd86-520a-bff0-12fcd4b94f81@faglife.invalid
+DTSTART:20270605T200000Z
+SUMMARY:Puppy Play · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Dresscode · puppy or handler | Einlass 22
+ :00–24:00\nhttps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:078fe369-5555-52e5-9ffb-c2ddb619fefc@faglife.invalid
+DTSTART:20270619T200000Z
+SUMMARY:Mud · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Einlass 22:00–24:00\nhttps://www.lab-ora
+ tory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e24e07-88ec-5233-8a75-12594d881b57@faglife.invalid
+DTSTART:20270620T140000Z
+SUMMARY:Drecksloch · Lab.oratory
+LOCATION:Lab.oratory\, Am Wriezener Bahnhof\, 10243 Berlin
+CATEGORIES:Fetisch & Cruising
+DESCRIPTION:Fetisch & Cruising | Kein Dresscode | Einlass 16:00–18:00\nht
+ tps://www.lab-oratory.de/events/
+URL:https://www.lab-oratory.de/events/
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+DTSTAMP:20261227T170219Z
 END:VEVENT
 BEGIN:VEVENT
 UID:e2c783e6-7310-521f-8f33-9f3695b84fa6@faglife.invalid
