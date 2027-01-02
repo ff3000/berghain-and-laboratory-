@@ -6,27 +6,6 @@ COLOR:#858585
 X-APPLE-CALENDAR-COLOR:#858585
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:Silvester Klubnacht
-DTSTART:20270101T000000Z
-DTSTAMP:20270101T000000Z
-UID:a1a3f5903e861e64ce9508314c9225d64f387493777e4f9551e56b393f4d49cc@club-
- calendar
-DESCRIPTION:Friday 01.01.2027 start 01:00 Silvester Klubnacht Berghain ABS
- 8LUTE \, Amanda Mussi \, BLANKA \, Chami \, Fiedel \, Kangding Ray \, Luke
-  Slater \, Marie-Julie \, Norman Nodge \, Ogazón \, Olivia Mendez \, Rosa
- ti \, Roulita \, Rødhåd Panorama Bar André Galluzzi \, BASHKKA \, CRYME
-  \, Edward \, Gabrielle Kwarteng \, Marie Montexier \, Mike Starr \, nd_ba
- umecker \, Oracy \, Pancratio \, Radio Slave \, Sedef Adasï \, Virginia 
- \, Yamour XXX-Floor Bell Towers \, Boys' Shorts \, Budino \, Cormac \, Cur
- ses \, I-F \, Kidcat B2B Broccoli \, Kittin & The Hacker \, PARAMIDA \, Pr
- om Night \, Soundstream Elektroakustischer Salon Efdemin Live \, JakoJako 
- Live \, Tobias. Live \, after/Schneider \, BANU \, Christian AB \, Dorisbu
- rg \, Jeena \, MXD \, Nick Höppner \, Thaïs
-LOCATION:Berghain\, Berlin
-TRANSP:TRANSPARENT
-URL:https://www.berghain.berlin/en/event/80808/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Erste Klubnacht
 DTSTART:20270102T225900Z
 DTSTAMP:20270102T225900Z
